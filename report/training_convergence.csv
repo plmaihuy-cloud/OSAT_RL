@@ -1,0 +1,5 @@
+mode,history_file,status,episodes,early100_reward_mean,late100_reward_mean,reward_change_pct,reward_slope_per_episode,slope_p_value,best_observed_reward,best_episode,final_policy_loss,final_value_loss,final_entropy
+ctde,history_ctde.csv,missing,0,,,,,,,,,,
+independent,history_independent.csv,ok,1000,183.00563928333338,190.30326985833327,3.987653387938244,0.010259329704954703,1.784627304216147e-13,213.82578,550.0,-0.0238449834287166,26.29188537597656,2.4525396823883057
+flat,history_flat.csv,missing,0,,,,,,,,,,
+value,history_value.csv,missing,0,,,,,,,,,,

@@ -1,0 +1,190 @@
+condition_id,policy,variability,demand,failure
+0,FIFO,Low,Steady,Low
+1,FIFO,Low,Steady,Medium
+2,FIFO,Low,Steady,High
+3,FIFO,Low,Seasonal,Low
+4,FIFO,Low,Seasonal,Medium
+5,FIFO,Low,Seasonal,High
+6,FIFO,Low,Surge,Low
+7,FIFO,Low,Surge,Medium
+8,FIFO,Low,Surge,High
+9,FIFO,Medium,Steady,Low
+10,FIFO,Medium,Steady,Medium
+11,FIFO,Medium,Steady,High
+12,FIFO,Medium,Seasonal,Low
+13,FIFO,Medium,Seasonal,Medium
+14,FIFO,Medium,Seasonal,High
+15,FIFO,Medium,Surge,Low
+16,FIFO,Medium,Surge,Medium
+17,FIFO,Medium,Surge,High
+18,FIFO,High,Steady,Low
+19,FIFO,High,Steady,Medium
+20,FIFO,High,Steady,High
+21,FIFO,High,Seasonal,Low
+22,FIFO,High,Seasonal,Medium
+23,FIFO,High,Seasonal,High
+24,FIFO,High,Surge,Low
+25,FIFO,High,Surge,Medium
+26,FIFO,High,Surge,High
+27,SPT,Low,Steady,Low
+28,SPT,Low,Steady,Medium
+29,SPT,Low,Steady,High
+30,SPT,Low,Seasonal,Low
+31,SPT,Low,Seasonal,Medium
+32,SPT,Low,Seasonal,High
+33,SPT,Low,Surge,Low
+34,SPT,Low,Surge,Medium
+35,SPT,Low,Surge,High
+36,SPT,Medium,Steady,Low
+37,SPT,Medium,Steady,Medium
+38,SPT,Medium,Steady,High
+39,SPT,Medium,Seasonal,Low
+40,SPT,Medium,Seasonal,Medium
+41,SPT,Medium,Seasonal,High
+42,SPT,Medium,Surge,Low
+43,SPT,Medium,Surge,Medium
+44,SPT,Medium,Surge,High
+45,SPT,High,Steady,Low
+46,SPT,High,Steady,Medium
+47,SPT,High,Steady,High
+48,SPT,High,Seasonal,Low
+49,SPT,High,Seasonal,Medium
+50,SPT,High,Seasonal,High
+51,SPT,High,Surge,Low
+52,SPT,High,Surge,Medium
+53,SPT,High,Surge,High
+54,EDD,Low,Steady,Low
+55,EDD,Low,Steady,Medium
+56,EDD,Low,Steady,High
+57,EDD,Low,Seasonal,Low
+58,EDD,Low,Seasonal,Medium
+59,EDD,Low,Seasonal,High
+60,EDD,Low,Surge,Low
+61,EDD,Low,Surge,Medium
+62,EDD,Low,Surge,High
+63,EDD,Medium,Steady,Low
+64,EDD,Medium,Steady,Medium
+65,EDD,Medium,Steady,High
+66,EDD,Medium,Seasonal,Low
+67,EDD,Medium,Seasonal,Medium
+68,EDD,Medium,Seasonal,High
+69,EDD,Medium,Surge,Low
+70,EDD,Medium,Surge,Medium
+71,EDD,Medium,Surge,High
+72,EDD,High,Steady,Low
+73,EDD,High,Steady,Medium
+74,EDD,High,Steady,High
+75,EDD,High,Seasonal,Low
+76,EDD,High,Seasonal,Medium
+77,EDD,High,Seasonal,High
+78,EDD,High,Surge,Low
+79,EDD,High,Surge,Medium
+80,EDD,High,Surge,High
+81,H-MARL-CTDE,Low,Steady,Low
+82,H-MARL-CTDE,Low,Steady,Medium
+83,H-MARL-CTDE,Low,Steady,High
+84,H-MARL-CTDE,Low,Seasonal,Low
+85,H-MARL-CTDE,Low,Seasonal,Medium
+86,H-MARL-CTDE,Low,Seasonal,High
+87,H-MARL-CTDE,Low,Surge,Low
+88,H-MARL-CTDE,Low,Surge,Medium
+89,H-MARL-CTDE,Low,Surge,High
+90,H-MARL-CTDE,Medium,Steady,Low
+91,H-MARL-CTDE,Medium,Steady,Medium
+92,H-MARL-CTDE,Medium,Steady,High
+93,H-MARL-CTDE,Medium,Seasonal,Low
+94,H-MARL-CTDE,Medium,Seasonal,Medium
+95,H-MARL-CTDE,Medium,Seasonal,High
+96,H-MARL-CTDE,Medium,Surge,Low
+97,H-MARL-CTDE,Medium,Surge,Medium
+98,H-MARL-CTDE,Medium,Surge,High
+99,H-MARL-CTDE,High,Steady,Low
+100,H-MARL-CTDE,High,Steady,Medium
+101,H-MARL-CTDE,High,Steady,High
+102,H-MARL-CTDE,High,Seasonal,Low
+103,H-MARL-CTDE,High,Seasonal,Medium
+104,H-MARL-CTDE,High,Seasonal,High
+105,H-MARL-CTDE,High,Surge,Low
+106,H-MARL-CTDE,High,Surge,Medium
+107,H-MARL-CTDE,High,Surge,High
+108,H-MARL-Independent,Low,Steady,Low
+109,H-MARL-Independent,Low,Steady,Medium
+110,H-MARL-Independent,Low,Steady,High
+111,H-MARL-Independent,Low,Seasonal,Low
+112,H-MARL-Independent,Low,Seasonal,Medium
+113,H-MARL-Independent,Low,Seasonal,High
+114,H-MARL-Independent,Low,Surge,Low
+115,H-MARL-Independent,Low,Surge,Medium
+116,H-MARL-Independent,Low,Surge,High
+117,H-MARL-Independent,Medium,Steady,Low
+118,H-MARL-Independent,Medium,Steady,Medium
+119,H-MARL-Independent,Medium,Steady,High
+120,H-MARL-Independent,Medium,Seasonal,Low
+121,H-MARL-Independent,Medium,Seasonal,Medium
+122,H-MARL-Independent,Medium,Seasonal,High
+123,H-MARL-Independent,Medium,Surge,Low
+124,H-MARL-Independent,Medium,Surge,Medium
+125,H-MARL-Independent,Medium,Surge,High
+126,H-MARL-Independent,High,Steady,Low
+127,H-MARL-Independent,High,Steady,Medium
+128,H-MARL-Independent,High,Steady,High
+129,H-MARL-Independent,High,Seasonal,Low
+130,H-MARL-Independent,High,Seasonal,Medium
+131,H-MARL-Independent,High,Seasonal,High
+132,H-MARL-Independent,High,Surge,Low
+133,H-MARL-Independent,High,Surge,Medium
+134,H-MARL-Independent,High,Surge,High
+135,H-MARL-ValueDecomp,Low,Steady,Low
+136,H-MARL-ValueDecomp,Low,Steady,Medium
+137,H-MARL-ValueDecomp,Low,Steady,High
+138,H-MARL-ValueDecomp,Low,Seasonal,Low
+139,H-MARL-ValueDecomp,Low,Seasonal,Medium
+140,H-MARL-ValueDecomp,Low,Seasonal,High
+141,H-MARL-ValueDecomp,Low,Surge,Low
+142,H-MARL-ValueDecomp,Low,Surge,Medium
+143,H-MARL-ValueDecomp,Low,Surge,High
+144,H-MARL-ValueDecomp,Medium,Steady,Low
+145,H-MARL-ValueDecomp,Medium,Steady,Medium
+146,H-MARL-ValueDecomp,Medium,Steady,High
+147,H-MARL-ValueDecomp,Medium,Seasonal,Low
+148,H-MARL-ValueDecomp,Medium,Seasonal,Medium
+149,H-MARL-ValueDecomp,Medium,Seasonal,High
+150,H-MARL-ValueDecomp,Medium,Surge,Low
+151,H-MARL-ValueDecomp,Medium,Surge,Medium
+152,H-MARL-ValueDecomp,Medium,Surge,High
+153,H-MARL-ValueDecomp,High,Steady,Low
+154,H-MARL-ValueDecomp,High,Steady,Medium
+155,H-MARL-ValueDecomp,High,Steady,High
+156,H-MARL-ValueDecomp,High,Seasonal,Low
+157,H-MARL-ValueDecomp,High,Seasonal,Medium
+158,H-MARL-ValueDecomp,High,Seasonal,High
+159,H-MARL-ValueDecomp,High,Surge,Low
+160,H-MARL-ValueDecomp,High,Surge,Medium
+161,H-MARL-ValueDecomp,High,Surge,High
+162,Flat MARL,Low,Steady,Low
+163,Flat MARL,Low,Steady,Medium
+164,Flat MARL,Low,Steady,High
+165,Flat MARL,Low,Seasonal,Low
+166,Flat MARL,Low,Seasonal,Medium
+167,Flat MARL,Low,Seasonal,High
+168,Flat MARL,Low,Surge,Low
+169,Flat MARL,Low,Surge,Medium
+170,Flat MARL,Low,Surge,High
+171,Flat MARL,Medium,Steady,Low
+172,Flat MARL,Medium,Steady,Medium
+173,Flat MARL,Medium,Steady,High
+174,Flat MARL,Medium,Seasonal,Low
+175,Flat MARL,Medium,Seasonal,Medium
+176,Flat MARL,Medium,Seasonal,High
+177,Flat MARL,Medium,Surge,Low
+178,Flat MARL,Medium,Surge,Medium
+179,Flat MARL,Medium,Surge,High
+180,Flat MARL,High,Steady,Low
+181,Flat MARL,High,Steady,Medium
+182,Flat MARL,High,Steady,High
+183,Flat MARL,High,Seasonal,Low
+184,Flat MARL,High,Seasonal,Medium
+185,Flat MARL,High,Seasonal,High
+186,Flat MARL,High,Surge,Low
+187,Flat MARL,High,Surge,Medium
+188,Flat MARL,High,Surge,High

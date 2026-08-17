@@ -1,0 +1,5 @@
+hypothesis,status,basis
+H1 Scheduling performance,Not supported,Paired policy-vs-FIFO comparisons for throughput and makespan using matched scenario/replication blocks.
+H2 Energy performance,Not supported,Paired energy-per-unit comparisons against FIFO.
+H3 Robustness,Evaluated descriptively,Scenario-level stability/CV and factorial policy×variability and policy×failure effects; industrial robustness remains outside the 6-hour prototype.
+H4 Training-convergence stability,Partially supported (1/1 available histories show significant positive reward slope),Episode-level reward trends from history files actually present in the result package.

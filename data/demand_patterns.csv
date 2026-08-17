@@ -1,0 +1,4 @@
+demand,type,description,parameters
+Steady,constant,Constant arrival rate,1.0
+Seasonal,sinusoidal,Weekly cycle (amplitude 0.3),0.3,168
+Surge,step,2-day surge (factor 1.5),1.5,72,120

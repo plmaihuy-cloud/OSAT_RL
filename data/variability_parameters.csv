@@ -1,0 +1,4 @@
+variability,cv_multiplier,mtbf_multiplier,arrival_rate_multiplier
+Low,0.5,1.5,1.0
+Medium,1.0,1.0,1.0
+High,1.5,0.67,1.0

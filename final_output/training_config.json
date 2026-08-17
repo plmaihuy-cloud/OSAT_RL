@@ -1,0 +1,18 @@
+{
+  "dt_min": 5.0,
+  "episodes": 1000,
+  "horizon_h": 6.0,
+  "seed": 42,
+  "device": "cpu",
+  "modes": [
+    "value"
+  ],
+  "lr": 0.0001,
+  "gamma": 0.995,
+  "gae_lambda": 0.98,
+  "clip": 0.15,
+  "epochs": 10,
+  "batch": 128,
+  "reward_scale": 1.0,
+  "timestamp": "2026-08-17 04:05:29"
+}

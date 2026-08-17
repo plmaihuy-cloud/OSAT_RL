@@ -1,0 +1,13 @@
+check,status,detail
+eval_ctde.csv,OK,270 rows; policy=H-MARL-CTDE
+eval_independent.csv,OK,270 rows; policy=H-MARL-Indep
+eval_flat.csv,OK,270 rows; policy=Flat-MARL
+eval_value.csv,OK,270 rows; policy=H-MARL-Value
+eval_heuristics.csv,OK,810 heuristic rows
+exact_duplicates,OK,No exact duplicate rows
+canonical_total_rows,OK,1890 rows; expected from observed design = 1890
+policies,OK,"{'H-MARL-CTDE': 270, 'H-MARL-Indep': 270, 'Flat-MARL': 270, 'H-MARL-Value': 270, 'FIFO': 270, 'SPT': 270, 'EDD': 270}"
+unique_operating_scenarios,OK,27 unique variability×demand×failure combinations
+replications,OK,"10 replications: [0, 1, 2, 3, 4]..."
+all_evaluations.csv,WARNING,"Existing file has 1080 rows and policies=['EDD', 'FIFO', 'H-MARL-Value', 'SPT']; canonical report uses per-policy files."
+tardiness,QUALIFICATION,All tardiness values are zero; excluded from discriminating inferential KPI tests for the 6-hour prototype.

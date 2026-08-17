@@ -1,0 +1,52 @@
+OSAT RL FINAL VALIDATION REPORT — 6-HOUR PROTOTYPE
+======================================================================
+
+1. DATASET AUDIT
+Canonical evaluation rows: 1890
+Policies: ['EDD', 'FIFO', 'Flat-MARL', 'H-MARL-CTDE', 'H-MARL-Indep', 'H-MARL-Value', 'SPT']
+Unique operating scenarios: 27
+Replications per policy/scenario design: 10
+Expected balanced size from observed design: 1890
+
+The canonical dataset is reconstructed from eval_ctde.csv, eval_independent.csv,
+eval_flat.csv, eval_value.csv, and eval_heuristics.csv. Existing all_evaluations.csv
+is treated as secondary because mixed evaluation runs can overwrite that file.
+
+2. PROTOTYPE BOUNDARY
+Configured horizon: 6.0 hours; dt_min: 5.0.
+Results are interpreted as controlled computational-prototype evidence, not live-factory validation.
+Tardiness is all zero and is therefore not used as a discriminating inferential KPI.
+Long-horizon seasonal/surge behavior and factory-calibrated due-date effects remain future work.
+
+3. BEST POLICY BY DESCRIPTIVE MEAN
+- throughput: H-MARL-Indep (19.6531)
+- makespan: Flat-MARL (7.19012)
+- flow_time: SPT (0.743638)
+- energy_efficiency: H-MARL-Indep (3.86959)
+- oee: H-MARL-Indep (69.768)
+
+4. GLOBAL POLICY TESTS
+- throughput: Friedman chi2=8.38793, p=0.211037, blocks=270
+- makespan: Friedman chi2=4.72727, p=0.579238, blocks=270
+- flow_time: Friedman chi2=3.09422, p=0.796932, blocks=270
+- energy_efficiency: Friedman chi2=4.28479, p=0.638197, blocks=270
+- oee: Friedman chi2=6.82115, p=0.337705, blocks=270
+
+5. TRAINING EVIDENCE
+Missing history files for: ctde, flat, value.
+Convergence claims are restricted to histories actually supplied.
+- independent: episodes=1000, early reward=183, late reward=190.3, slope=0.01026, p=1.785e-13, best=213.8 at ep 550
+
+6. HYPOTHESIS STATUS
+- H1 Scheduling performance: Not supported. Paired policy-vs-FIFO comparisons for throughput and makespan using matched scenario/replication blocks.
+- H2 Energy performance: Not supported. Paired energy-per-unit comparisons against FIFO.
+- H3 Robustness: Evaluated descriptively. Scenario-level stability/CV and factorial policy×variability and policy×failure effects; industrial robustness remains outside the 6-hour prototype.
+- H4 Training-convergence stability: Partially supported (1/1 available histories show significant positive reward slope). Episode-level reward trends from history files actually present in the result package.
+
+7. THESIS INTERPRETATION
+Use the 1,890-row canonical dataset as the main evaluation evidence when the default
+7-policy × 27-scenario × 10-replication design is present. Do not inflate sample size
+with repeated copies of identical policy-labelled scenario structures.
+The 6-hour horizon should be described as a resource-constrained prototype horizon.
+Future work should extend to multi-day/week horizons, factory-calibrated demand and
+due dates, MES/equipment logs, shadow-mode validation, and controlled industrial trials.
