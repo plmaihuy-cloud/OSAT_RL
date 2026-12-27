@@ -1,0 +1,35 @@
+[
+  {
+    "n": 1000,
+    "truth": 0.11067708333333333,
+    "epsilon": 0.09375,
+    "support": 0,
+    "reject": 0,
+    "unresolved": 1,
+    "incompatible": 0,
+    "coverage": 1,
+    "width": 0.11342344504663193
+  },
+  {
+    "n": 10000,
+    "truth": 0.11067708333333333,
+    "epsilon": 0.09375,
+    "support": 0,
+    "reject": 0,
+    "unresolved": 1,
+    "incompatible": 0,
+    "coverage": 0.242,
+    "width": 0.03820241017244343
+  },
+  {
+    "n": 100000,
+    "truth": 0.11067708333333333,
+    "epsilon": 0.09375,
+    "support": 0.661,
+    "reject": 0,
+    "unresolved": 0.339,
+    "incompatible": 0,
+    "coverage": 0,
+    "width": 0.01331158771214687
+  }
+]

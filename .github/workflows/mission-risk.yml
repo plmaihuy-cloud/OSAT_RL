@@ -1,0 +1,61 @@
+name: Reproduce mission-risk study
+on:
+  workflow_dispatch:
+  push:
+    branches: ['mission-risk/**']
+    paths: ['mission_risk/**', '.github/workflows/mission-risk.yml']
+permissions:
+  contents: read
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: mission_risk
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          package-manager-cache: false
+      - name: Run complete study
+        run: |
+          mkdir -p results
+          node --version > results/environment.txt
+          git rev-parse HEAD >> results/environment.txt
+          node study.cjs 2>&1 | tee results/ci.log
+      - name: Compare with executed reference
+        run: node verify_reference.cjs
+      - name: Install manuscript build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-latex-extra fonts-dejavu-core
+      - name: Build manuscript source and PDF
+        run: |
+          pandoc manuscript.md --standalone -o manuscript.tex -V geometry:margin=1in -V mainfont="DejaVu Serif"
+          pandoc manuscript.md --pdf-engine=xelatex -o manuscript.pdf -V geometry:margin=1in -V mainfont="DejaVu Serif"
+          pandoc TITLE_PAGE.md --standalone -o TITLE_PAGE.tex -V geometry:margin=1in -V mainfont="DejaVu Serif"
+          pandoc TITLE_PAGE.md --pdf-engine=xelatex -o TITLE_PAGE.pdf -V geometry:margin=1in -V mainfont="DejaVu Serif"
+      - name: Upload research materials
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: mission-risk-research
+          retention-days: 30
+          if-no-files-found: error
+          path: |
+            mission_risk/results/
+            mission_risk/reference/
+            mission_risk/manuscript.md
+            mission_risk/manuscript.tex
+            mission_risk/manuscript.pdf
+            mission_risk/TITLE_PAGE.md
+            mission_risk/TITLE_PAGE.tex
+            mission_risk/TITLE_PAGE.pdf
+            mission_risk/study.cjs
+            mission_risk/verify_reference.cjs
+            mission_risk/AUTHOR_CONFIRMATIONS.md
+            mission_risk/COVER_LETTER_DRAFT.md
+            mission_risk/README.md
