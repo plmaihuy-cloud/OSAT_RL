@@ -61,9 +61,9 @@ class hazards and the stated reset rule make this calculation explicit.
 𝑗𝑤,
 𝑅(𝑤) = 𝑏⊤𝑤
 𝑠⊤𝑤.
-Given pass-probability intervals [l_j,u_j], define the compatible population set and its risk
-range. A positive denominator is required throughout. In the experiments every target-screen
-pass probability is at least one half, preventing a zero-yield interpretation.
+Given pass-probability intervals [𝑙𝑗,𝑢𝑗], define the compatible population set and its risk range.
+A positive denominator is required throughout. In the experiments every target-screen pass
+probability is at least one half, preventing a zero-yield interpretation.
 𝒲(𝐷) = {𝑤≥0 ∶1⊤𝑤= 1, 𝑙𝑗≤𝑎⊤
 𝑗𝑤≤𝑢𝑗∀𝑗},
 𝐿(𝐷) =
@@ -79,8 +79,8 @@ L(D)>𝜀. Otherwise the decision remains unresolved. An empty compatible set is
 as model–data incompatibility and is never treated as support. The strict inequalities are
 conservative at the boundary; the code adds a 10⁻¹² numerical margin.
 For general K, the risk endpoints follow from the Charnes–Cooper transformation [3]: put
-z=w/(𝑠⊤𝑤), t=1/(𝑠⊤𝑤), impose 𝑠⊤𝑧= 1, 1⊤𝑧= 𝑡, z≥0, t≥0 and l_j t≤𝑎⊤
-𝑗𝑧≤u_j t, then minimize
+z=w/(𝑠⊤𝑤), t=1/(𝑠⊤𝑤), impose 𝑠⊤𝑧= 1, 1⊤𝑧= 𝑡, z≥0, t≥0 and 𝑙𝑗t≤𝑎⊤
+𝑗𝑧≤𝑢𝑗t, then minimize
 or maximize 𝑏⊤𝑧. The experiments use three classes. Eliminating the healthy-class weight
 leaves a two-dimensional simplex, which is intersected with confidence half-planes. A positive-
 denominator linear-fractional function attains an extremum at a polygon vertex.
@@ -330,18 +330,20 @@ Not applicable.
 Consent for publication
 Not applicable.
 Funding
-[Author confirmation required for this study.]
+This research did not receive any specific grant from funding agencies in the public, commer-
+cial, or not-for-profit sectors.
 Declaration of conflicting interest
-[Author confirmation required for this study.]
+The author declared no potential conflicts of interest with respect to the research, authorship,
+and/or publication of this article.
 Data availability
 The executable source, synthetic reference summaries and reproduction instructions are sup-
 plied as supplementary material. The observed data are simulated binomial counts, not con-
 troller or EtherCAT measurements.
 Use of AI assistance
 ChatGPT assisted with literature retrieval, mathematical exposition, code development, nu-
-merical execution in a JavaScript tool runtime, and manuscript drafting. The code was sub-
-sequently executed and checked against the reference summaries on GitHub Actions. Final
-author review and responsibility remain with the human author.
+merical execution in a JavaScript tool runtime, and manuscript drafting. The code was subse-
+quently executed and checked against the reference summaries on GitHub Actions. Respon-
+sibility for the final manuscript and its scientific claims rests with the human author.
 References
 1. Ling X, Yin R, Wang L. Optimal burn-in for minimally repaired components from n sub-
 populations. Proceedings of the Institution of Mechanical Engineers, Part O: Journal of
@@ -352,8 +354,8 @@ models. Biometrika. 1975;62(1):57–70.
 https://doi.org/10.1093/biomet/62.1.57
 3. Charnes A, Cooper WW. Programming with linear fractional functionals. Naval Research
 Logistics Quarterly. 1962;9(3–4):181–186.
-https://doi.org/10.1002/nav.3800090303
 7
+https://doi.org/10.1002/nav.3800090303
 4. Hoeffding W. Probability inequalities for sums of bounded random variables. Journal of
 the American Statistical Association. 1963;58(301):13–30.
 https://doi.org/10.1080/01621459.1963.10500830

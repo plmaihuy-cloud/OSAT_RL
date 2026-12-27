@@ -4,6 +4,6 @@
 3. Cover letter: 03_Cover_Letter.pdf or .docx.
 4. Supplement: 04_Supplementary_Material.zip.
 5. Inspect PNG page renders and the preflight report before upload.
-6. Complete study-specific funding/competing-interest statements if they are still marked pending.
-7. The human author must approve the final work and make the journal's originality/exclusivity declarations at submission.
+6. Funding and competing-interest declarations were explicitly confirmed by the author for this study.
+7. The human author must make the journal's originality/exclusivity declarations at submission.
 No manuscript has been submitted by this workflow. A successful technical build is not a finding of novelty or a guarantee of acceptance.

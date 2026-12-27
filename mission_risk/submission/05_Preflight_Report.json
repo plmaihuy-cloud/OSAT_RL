@@ -2,13 +2,13 @@
   "documents": {
     "01_Manuscript": {
       "pages": 8,
-      "characters": 21519,
+      "characters": 21707,
       "page_boundary_violations": [],
       "replacement_characters": 0
     },
     "02_Title_Page": {
       "pages": 1,
-      "characters": 979,
+      "characters": 1160,
       "page_boundary_violations": [],
       "replacement_characters": 0
     },
@@ -19,7 +19,7 @@
       "replacement_characters": 0
     }
   },
-  "pending_author_declarations": true,
-  "visual_review": "Pending review of rendered PNG pages",
-  "source_commit": "6bb05790691ea44a5ffc4b0e5327fcdc4fd948cc"
+  "pending_author_declarations": false,
+  "visual_review": "Rendered pages available for inspection; see 07_Visual_Review.md",
+  "source_commit": "468fb5c337a3b40031f8e16f32af360c17a71a3b"
 }

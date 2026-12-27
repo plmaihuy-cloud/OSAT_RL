@@ -157,10 +157,11 @@ the stated reset rule make this calculation explicit.
 p_j(w)=a_j^\top w,\qquad R(w)=\frac{b^\top w}{s^\top w}.
 \]
 
-Given pass-probability intervals {[}l\_j,u\_j{]}, define the compatible
-population set and its risk range. A positive denominator is required
-throughout. In the experiments every target-screen pass probability is
-at least one half, preventing a zero-yield interpretation.
+Given pass-probability intervals {[}\(l_j\),\(u_j\){]}, define the
+compatible population set and its risk range. A positive denominator is
+required throughout. In the experiments every target-screen pass
+probability is at least one half, preventing a zero-yield
+interpretation.
 
 \[
 \begin{aligned}
@@ -180,8 +181,8 @@ margin.
 
 For general K, the risk endpoints follow from the Charnes--Cooper
 transformation {[}3{]}: put z=w/(\(s^\top w\)), t=1/(\(s^\top w\)),
-impose \(s^\top z=1\), \(\mathbf{1}^\top z=t\), z≥0, t≥0 and l\_j
-t≤\(a_j^\top z\)≤u\_j t, then minimize or maximize \(b^\top z\). The
+impose \(s^\top z=1\), \(\mathbf{1}^\top z=t\), z≥0, t≥0 and \(l_j\)
+t≤\(a_j^\top z\)≤\(u_j\) t, then minimize or maximize \(b^\top z\). The
 experiments use three classes. Eliminating the healthy-class weight
 leaves a two-dimensional simplex, which is intersected with confidence
 half-planes. A positive-denominator linear-fractional function attains
@@ -517,12 +518,14 @@ Not applicable.
 
 \subsection{Funding}\label{funding}
 
-{[}Author confirmation required for this study.{]}
+This research did not receive any specific grant from funding agencies
+in the public, commercial, or not-for-profit sectors.
 
 \subsection{Declaration of conflicting
 interest}\label{declaration-of-conflicting-interest}
 
-{[}Author confirmation required for this study.{]}
+The author declared no potential conflicts of interest with respect to
+the research, authorship, and/or publication of this article.
 
 \subsection{Data availability}\label{data-availability}
 
@@ -535,8 +538,9 @@ are simulated binomial counts, not controller or EtherCAT measurements.
 ChatGPT assisted with literature retrieval, mathematical exposition,
 code development, numerical execution in a JavaScript tool runtime, and
 manuscript drafting. The code was subsequently executed and checked
-against the reference summaries on GitHub Actions. Final author review
-and responsibility remain with the human author.
+against the reference summaries on GitHub Actions. Responsibility for
+the final manuscript and its scientific claims rests with the human
+author.
 
 \section{References}\label{references}
 
