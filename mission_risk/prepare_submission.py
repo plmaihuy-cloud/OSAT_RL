@@ -13,8 +13,17 @@ build("manuscript.md","01_Manuscript")
 build("TITLE_PAGE.md","02_Title_Page")
 build("COVER_LETTER.md","03_Cover_Letter")
 with zipfile.ZipFile(out/"04_Supplementary_Material.zip","w",zipfile.ZIP_DEFLATED) as z:
-    for name in ["study.cjs","verify_reference.cjs","README.md"]:
+    for name in ["study.cjs","verify_reference.cjs"]:
         z.write(name)
+    z.writestr("README.md", """# Reproducibility supplement
+All observations are synthetic binomial-count simulations. No controller or EtherCAT measurements are used.
+Run node study.cjs followed by node verify_reference.cjs from the extracted folder.
+The source defines 45 configurations, seven policies and 1,000 replications per configuration, plus three reset-misspecification stress configurations.
+The supplied reference contains 315 summary rows and three stress summaries. A successful rerun matches these values within absolute tolerance 1e-9.
+The Monte Carlo records across policies share random numbers and must not be treated as independent policy samples.
+Confidence guarantees assume the declared class catalog and fresh independent audit batches. They do not cover omitted reset mechanisms.
+The numerical study does not establish superiority of adaptive audit selection or reliability of physical equipment.
+""")
     for folder in ["reference","results"]:
         for p in Path(folder).rglob("*"):
             if p.is_file():z.write(p)
@@ -32,6 +41,7 @@ for name in ["01_Manuscript","02_Title_Page","03_Cover_Letter"]:
         page.get_pixmap(matrix=pymupdf.Matrix(1,1),alpha=False).save(out/(name+"-page-"+str(i+1)+".png"))
     assert not violations,(name,violations)
     assert len(full)>100,(name,"empty PDF")
+    assert not doc.metadata.get("author"),(name,"unexpected PDF author metadata")
     if name=="01_Manuscript":
         for ident in ["plmaihuy@gmail.com","0009-0001-2812-2689","Mai Ngoc Huy"]:
             assert ident not in full,"Anonymization failure: "+ident

@@ -151,12 +151,22 @@ ChatGPT assisted with literature retrieval, mathematical exposition, code develo
 
 # References
 
-1. Ling X, Yin R, Wang L. Optimal burn-in for minimally repaired components from n subpopulations. *Proceedings of the Institution of Mechanical Engineers, Part O: Journal of Risk and Reliability*. 2025;239(1):31–40. https://doi.org/10.1177/1748006X231223280
+1. Ling X, Yin R, Wang L. Optimal burn-in for minimally repaired components from n subpopulations. *Proceedings of the Institution of Mechanical Engineers, Part O: Journal of Risk and Reliability*. 2025;239(1):31–40. 
 
-2. Atkinson AC, Fedorov VV. The design of experiments for discriminating between two rival models. *Biometrika*. 1975;62(1):57–70. https://doi.org/10.1093/biomet/62.1.57
+<https://doi.org/10.1177/1748006X231223280>
 
-3. Charnes A, Cooper WW. Programming with linear fractional functionals. *Naval Research Logistics Quarterly*. 1962;9(3–4):181–186. https://doi.org/10.1002/nav.3800090303
+2. Atkinson AC, Fedorov VV. The design of experiments for discriminating between two rival models. *Biometrika*. 1975;62(1):57–70. 
 
-4. Hoeffding W. Probability inequalities for sums of bounded random variables. *Journal of the American Statistical Association*. 1963;58(301):13–30. https://doi.org/10.1080/01621459.1963.10500830
+<https://doi.org/10.1093/biomet/62.1.57>
 
-5. Kijima M. Some results for repairable systems with general repair. *Journal of Applied Probability*. 1989;26(1):89–102. https://doi.org/10.2307/3214319
+3. Charnes A, Cooper WW. Programming with linear fractional functionals. *Naval Research Logistics Quarterly*. 1962;9(3–4):181–186. 
+
+<https://doi.org/10.1002/nav.3800090303>
+
+4. Hoeffding W. Probability inequalities for sums of bounded random variables. *Journal of the American Statistical Association*. 1963;58(301):13–30. 
+
+<https://doi.org/10.1080/01621459.1963.10500830>
+
+5. Kijima M. Some results for repairable systems with general repair. *Journal of Applied Probability*. 1989;26(1):89–102. 
+
+<https://doi.org/10.2307/3214319>
