@@ -1,0 +1,1778 @@
+{
+  "alpha": 0.05,
+  "base_seed": 2026122701,
+  "budget": "180*n planned exposure units; direct enrollment floor(3*n/(1+mission_ratio))",
+  "cases": [
+    {
+      "beta": 0.7,
+      "case_id": 0,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 0.7,
+      "case_id": 1,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 0.7,
+      "case_id": 2,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 0.7,
+      "case_id": 3,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 0.7,
+      "case_id": 4,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 0.7,
+      "case_id": 5,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 0.7,
+      "case_id": 6,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 0.7,
+      "case_id": 7,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 0.7,
+      "case_id": 8,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 0.7,
+      "case_id": 9,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 0.7,
+      "case_id": 10,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 0.7,
+      "case_id": 11,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 0.7,
+      "case_id": 12,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 0.7,
+      "case_id": 13,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 0.7,
+      "case_id": 14,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 0.7,
+      "case_id": 15,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 0.7,
+      "case_id": 16,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 0.7,
+      "case_id": 17,
+      "correlation": 0.0,
+      "fit_beta": 0.7,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.0,
+      "case_id": 18,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.0,
+      "case_id": 19,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.0,
+      "case_id": 20,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.0,
+      "case_id": 21,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.0,
+      "case_id": 22,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.0,
+      "case_id": 23,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.0,
+      "case_id": 24,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.0,
+      "case_id": 25,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.0,
+      "case_id": 26,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.0,
+      "case_id": 27,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.0,
+      "case_id": 28,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.0,
+      "case_id": 29,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.0,
+      "case_id": 30,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.0,
+      "case_id": 31,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.0,
+      "case_id": 32,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.0,
+      "case_id": 33,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.0,
+      "case_id": 34,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.0,
+      "case_id": 35,
+      "correlation": 0.0,
+      "fit_beta": 1.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.2,
+      "case_id": 36,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.2,
+      "case_id": 37,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.2,
+      "case_id": 38,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.2,
+      "case_id": 39,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.2,
+      "case_id": 40,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.2,
+      "case_id": 41,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.2,
+      "case_id": 42,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.2,
+      "case_id": 43,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.2,
+      "case_id": 44,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.2,
+      "case_id": 45,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.2,
+      "case_id": 46,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.2,
+      "case_id": 47,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.2,
+      "case_id": 48,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.2,
+      "case_id": 49,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.2,
+      "case_id": 50,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 1.2,
+      "case_id": 51,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.2,
+      "case_id": 52,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 1.2,
+      "case_id": 53,
+      "correlation": 0.0,
+      "fit_beta": 1.2,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 54,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 2.0,
+      "case_id": 55,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 2.0,
+      "case_id": 56,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 2.0,
+      "case_id": 57,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 58,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 59,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 60,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 2.0,
+      "case_id": 61,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 2.0,
+      "case_id": 62,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 2.0,
+      "case_id": 63,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 64,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 65,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 66,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 2.0,
+      "case_id": 67,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 2.0,
+      "case_id": 68,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 2.0,
+      "case_id": 69,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 70,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 71,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 3.0,
+      "case_id": 72,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 3.0,
+      "case_id": 73,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 3.0,
+      "case_id": 74,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 3.0,
+      "case_id": 75,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 3.0,
+      "case_id": 76,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 3.0,
+      "case_id": 77,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.35,
+      "kind": "in_catalog",
+      "lam": 0.35,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 3.0,
+      "case_id": 78,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 3.0,
+      "case_id": 79,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 3.0,
+      "case_id": 80,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 3.0,
+      "case_id": 81,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 3.0,
+      "case_id": 82,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 3.0,
+      "case_id": 83,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "in_catalog",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 3.0,
+      "case_id": 84,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 3.0,
+      "case_id": 85,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 3.0,
+      "case_id": 86,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 0.5
+    },
+    {
+      "beta": 3.0,
+      "case_id": 87,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 3.0,
+      "case_id": 88,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.8,
+        0.1,
+        0.1,
+        0
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 3.0,
+      "case_id": 89,
+      "correlation": 0.0,
+      "fit_beta": 3.0,
+      "fit_lam": 1.2,
+      "kind": "in_catalog",
+      "lam": 1.2,
+      "rho": null,
+      "w": [
+        0.95,
+        0.0125,
+        0.0125,
+        0.025
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 90,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "omitted_partial_reset",
+      "lam": 0.6931471805599453,
+      "rho": 0.25,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 91,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "omitted_partial_reset",
+      "lam": 0.6931471805599453,
+      "rho": 0.5,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 92,
+      "correlation": 0.0,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "omitted_partial_reset",
+      "lam": 0.6931471805599453,
+      "rho": 0.75,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 93,
+      "correlation": 0.0001,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "dependent_batches",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 94,
+      "correlation": 0.001,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "dependent_batches",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 95,
+      "correlation": 0.01,
+      "fit_beta": 2.0,
+      "fit_lam": 0.6931471805599453,
+      "kind": "dependent_batches",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0,
+        0,
+        0.2
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 96,
+      "correlation": 0.0,
+      "fit_beta": 2,
+      "fit_lam": 0.658489821531948,
+      "kind": "wrong_component_laws",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.05,
+        0.05,
+        0.1
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 97,
+      "correlation": 0.0,
+      "fit_beta": 2,
+      "fit_lam": 0.7278045395879426,
+      "kind": "wrong_component_laws",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.05,
+        0.05,
+        0.1
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 98,
+      "correlation": 0.0,
+      "fit_beta": 1.9,
+      "fit_lam": 0.6931471805599453,
+      "kind": "wrong_component_laws",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.05,
+        0.05,
+        0.1
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 99,
+      "correlation": 0.0,
+      "fit_beta": 2.1,
+      "fit_lam": 0.6931471805599453,
+      "kind": "wrong_component_laws",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.05,
+        0.05,
+        0.1
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 100,
+      "correlation": 0.0,
+      "fit_beta": 1.9,
+      "fit_lam": 0.658489821531948,
+      "kind": "wrong_component_laws",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.05,
+        0.05,
+        0.1
+      ],
+      "y": 2.0
+    },
+    {
+      "beta": 2.0,
+      "case_id": 101,
+      "correlation": 0.0,
+      "fit_beta": 2.1,
+      "fit_lam": 0.7278045395879426,
+      "kind": "wrong_component_laws",
+      "lam": 0.6931471805599453,
+      "rho": null,
+      "w": [
+        0.8,
+        0.05,
+        0.05,
+        0.1
+      ],
+      "y": 2.0
+    }
+  ],
+  "common_randomness": "The target-screen count is shared among the three screening programs within each replicate; other batches and direct follow-up are separately sampled.",
+  "computation": "Vectorized active-constraint enumeration, checked against Charnes-Cooper linear programs on sampled count realizations.",
+  "cost_limit": "Exposure time only; diversified program uses 4n items vs 3n for split programs. Preparation cost not equalized.",
+  "date": "2026-12-27",
+  "designs": [
+    "split_zero",
+    "split_unit",
+    "diversified"
+  ],
+  "direct_comparator": "95% Clopper-Pearson interval on failures among screened survivors",
+  "in_catalog_worlds": 90,
+  "independent_seed_blocks": 10,
+  "interval_methods": [
+    "hoeffding",
+    "clopper_pearson"
+  ],
+  "multiplicity": "Pointwise CP intervals plus Bonferroni simultaneous upper limits for false-support rates across the declared in-catalog rows.",
+  "n_values": [
+    1000,
+    10000,
+    100000
+  ],
+  "primary_contrasts": "Diversified minus split_unit and direct, paired by replicate, on correct decisions at offsets +/-0.005. Descriptive pointwise intervals; no superiority selected after execution.",
+  "protocol_version": 1,
+  "raw_data": "Compressed integer batch counts, seed identifiers and case definitions retained; interval methods and thresholds reuse those counts.",
+  "registration_status": "Locally frozen protocol before this run, not an external preregistration.",
+  "repetitions": 10000,
+  "scope": "Fixed known component laws and independent binary batches for in-catalog guarantees. Stress cases deliberately violate those assumptions. No industrial prevalence or absolute priority claim.",
+  "seed_block_size": 1000,
+  "stress_worlds": 12,
+  "threshold_offsets": [
+    -0.005,
+    0,
+    0.005
+  ],
+  "threshold_rule": "true risk plus offset; exclude values outside (0,1), before sampling",
+  "world_count": 102
+}

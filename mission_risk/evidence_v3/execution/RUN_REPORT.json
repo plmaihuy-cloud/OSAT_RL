@@ -1,0 +1,22 @@
+{
+  "protocol_sha256": "105efbd6b34a78a76b0379913e342f13e4e431ad8766cac5ec51b40c8c78c869",
+  "reps": 10000,
+  "worlds": 102,
+  "in_catalog_worlds": 90,
+  "stress_worlds": 12,
+  "independent_world_sample_size_configurations": 306,
+  "replicate_configuration_runs": 3060000,
+  "policy_interval_evaluations": 21420000,
+  "summary_rows": 6426,
+  "paired_contrast_rows": 3672,
+  "lp_endpoint_pairs_checked": 1224,
+  "max_lp_vertex_discrepancy": 6.245004513516506e-16,
+  "all_checks_passed": true,
+  "elapsed_seconds": 166.8,
+  "raw_counts_bytes": 42014072,
+  "counts_semantics": "Synthetic batch counts. Shared among interval methods and thresholds; policy evaluations are not independent experiments.",
+  "smallest_pointwise_precision_example": [
+    0.4901513805899805,
+    0.5098486194100196
+  ]
+}
