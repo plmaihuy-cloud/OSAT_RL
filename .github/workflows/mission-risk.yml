@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: ['mission-risk/**']
-    paths: ['mission_risk/**', '.github/workflows/mission-risk.yml']
+    paths: ['mission_risk/**', '.github/workflows/mission-risk.yml', '!mission_risk/submission/**', '!mission_risk/JRR_Submission_Package.zip']
 permissions:
-  contents: read
+  contents: write
 jobs:
   study:
     runs-on: ubuntu-latest
@@ -32,20 +32,31 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y pandoc texlive-xetex texlive-latex-extra fonts-dejavu-core
-      - name: Build manuscript source and PDF
+      - name: Prepare and audit submission files
         run: |
-          pandoc manuscript.md --standalone -o manuscript.tex -V geometry:margin=1in -V mainfont="DejaVu Serif"
-          pandoc manuscript.md --pdf-engine=xelatex -o manuscript.pdf -V geometry:margin=1in -V mainfont="DejaVu Serif"
-          pandoc TITLE_PAGE.md --standalone -o TITLE_PAGE.tex -V geometry:margin=1in -V mainfont="DejaVu Serif"
-          pandoc TITLE_PAGE.md --pdf-engine=xelatex -o TITLE_PAGE.pdf -V geometry:margin=1in -V mainfont="DejaVu Serif"
+          python3 -m venv /tmp/mission-risk-render
+          /tmp/mission-risk-render/bin/pip install pymupdf
+          /tmp/mission-risk-render/bin/pip freeze > results/render-environment.txt
+          /tmp/mission-risk-render/bin/python prepare_submission.py
+      - name: Save generated submission files on study branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add submission JRR_Submission_Package.zip
+          if ! git diff --cached --quiet; then
+            git commit -m "Build and audit journal submission package [skip ci]"
+            git push origin HEAD:mission-risk/submission-package
+          fi
       - name: Upload research materials
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: mission-risk-research
+          name: JRR-submission-package
           retention-days: 30
           if-no-files-found: error
           path: |
+            mission_risk/submission/
+            mission_risk/JRR_Submission_Package.zip
             mission_risk/results/
             mission_risk/reference/
             mission_risk/manuscript.md

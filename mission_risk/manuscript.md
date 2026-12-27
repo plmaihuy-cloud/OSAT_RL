@@ -29,8 +29,11 @@ $$
 Given pass-probability intervals [l_j,u_j], define the compatible population set and its risk range. A positive denominator is required throughout. In the experiments every target-screen pass probability is at least one half, preventing a zero-yield interpretation.
 
 $$
-\mathcal W(D)=\{w\ge0:\mathbf1^\top w=1,\ l_j\le a_j^\top w\le u_j\ \forall j\},\qquad
-L(D)=\min_{w\in\mathcal W(D)}R(w),\quad U(D)=\max_{w\in\mathcal W(D)}R(w).
+\begin{aligned}
+\mathcal W(D)&=\{w\ge0:\mathbf1^\top w=1,\ l_j\le a_j^\top w\le u_j\ \forall j\},\\
+L(D)&=\min_{w\in\mathcal W(D)}R(w),\\
+U(D)&=\max_{w\in\mathcal W(D)}R(w).
+\end{aligned}
 $$
 
 Support for a declared risk threshold ε requires U(D)<ε; evidence of exceeding it requires L(D)>ε. Otherwise the decision remains unresolved. An empty compatible set is reported as model–data incompatibility and is never treated as support. The strict inequalities are conservative at the boundary; the code adds a 10⁻¹² numerical margin.
@@ -71,7 +74,7 @@ The program samples aggregate binomial counts by mode-centered probability recur
 
 At π=0.20, exact knowledge of the continuous-screen pass probability 0.90 identifies the risk interval [1/12,5/48], or [8.3333%,10.4167%]. The 9.375% threshold lies inside it. Thus even unlimited observations from this unchanged screen do not determine the decision. Repeating the same screen produced no resolved decisions at n=100,000 in the five mixture settings shown in Table 1.
 
-Table 1 reports the proportion of runs producing either support or rejection, excluding unresolved and incompatible outcomes. Each entry uses 1,000 replications and a maximum planned-time budget of 12,000,000 units. At θ=0.5, true risk equals the threshold and non-resolution is expected from the conservative decision rule.
+Table 1 reports the proportion of all runs producing either support or rejection; unresolved and incompatible outcomes do not count as resolved decisions. Each entry uses 1,000 replications and a maximum planned-time budget of 12,000,000 units. At θ=0.5, true risk equals the threshold and non-resolution is expected from the conservative decision rule.
 
 | Fault-mixture fraction θ | Repeat | Fixed 2 | Fixed 12 | Selected audit | Direct follow-up |
 |---:|---:|---:|---:|---:|---:|
@@ -122,6 +125,29 @@ For a continuous-screen pass probability of 0.90, w_E+w_W=0.20. The numerator 0.
 ## A5. Cross-catalog observational alias
 
 Let A=exp[−log(2)49/60], B=exp[−log(2)49²/(3600×12)] and C=exp[−log(2)49²/3600]. The observed stress audit probability is 0.8+0.2C. Setting θ*=(C−A)/(B−A) produces the same probability under the full-reset mixture with weights 0.8, 0.2(1−θ*), 0.2θ*. Both populations also have continuous-screen pass probability 0.90. Their two independent binomial count laws therefore coincide for every pair of sample sizes. Their mission risks differ as calculated in Section 6, proving that those observations alone cannot validate the extrapolation.
+
+# Statements and Declarations
+
+## Ethical considerations
+This mathematical and computational study used synthetic data only. It involved no human participants, personal data, animals or physical equipment experiments.
+
+## Consent to participate
+Not applicable.
+
+## Consent for publication
+Not applicable.
+
+## Funding
+[Author confirmation required for this study.]
+
+## Declaration of conflicting interest
+[Author confirmation required for this study.]
+
+## Data availability
+The executable source, synthetic reference summaries and reproduction instructions are supplied as supplementary material. The observed data are simulated binomial counts, not controller or EtherCAT measurements.
+
+## Use of AI assistance
+ChatGPT assisted with literature retrieval, mathematical exposition, code development, numerical execution in a JavaScript tool runtime, and manuscript drafting. The code was subsequently executed and checked against the reference summaries on GitHub Actions. Final author review and responsibility remain with the human author.
 
 # References
 
