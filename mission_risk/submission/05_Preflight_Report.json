@@ -1,8 +1,8 @@
 {
   "documents": {
     "01_Manuscript": {
-      "pages": 7,
-      "characters": 21481,
+      "pages": 8,
+      "characters": 21519,
       "page_boundary_violations": [],
       "replacement_characters": 0
     },
@@ -14,12 +14,12 @@
     },
     "03_Cover_Letter": {
       "pages": 1,
-      "characters": 1123,
+      "characters": 1121,
       "page_boundary_violations": [],
       "replacement_characters": 0
     }
   },
   "pending_author_declarations": true,
   "visual_review": "Pending review of rendered PNG pages",
-  "source_commit": "9ae3a14426f3b46bc7f3c9181c2be1c50a7be779"
+  "source_commit": "6bb05790691ea44a5ffc4b0e5327fcdc4fd948cc"
 }

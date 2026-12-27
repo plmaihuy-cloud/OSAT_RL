@@ -47,16 +47,16 @@ industrial controller’s reliability nor establishes a generally superior audit
 1
 2. Observation and decision model
 Let w contain the proportions of K latent component classes, with nonnegative entries sum-
-ming to one. For audit j, let a_jk be the known probability that class k passes. Each audit
+ming to one. For audit j, let 𝑎𝑗𝑘be the known probability that class k passes. Each audit
 batch contains independently sampled items from the same population; an item contributes
 one binary pass/fail verdict. Audit batches are independent. The component laws and reset
 effects are assumed known within the declared catalog; their estimation from physical data
 is outside this study.
-For a fixed target acceptance screen, let s_k be its pass probability and f_k the conditional
-probability of a subsequent mission failure among class-k survivors. Defining b_k=s_k f_k
-gives the accepted-population mission risk below. Any dependence between screening and
-mission within a class must already be represented in f_k. In the numerical examples, deter-
-ministic class hazards and the stated reset rule make this calculation explicit.
+For a fixed target acceptance screen, let 𝑠𝑘be its pass probability and 𝑓𝑘the conditional
+probability of a subsequent mission failure among class-k survivors. Defining 𝑏𝑘=𝑠𝑘𝑓𝑘gives
+the accepted-population mission risk below. Any dependence between screening and mission
+within a class must already be represented in 𝑓𝑘. In the numerical examples, deterministic
+class hazards and the stated reset rule make this calculation explicit.
 𝑝𝑗(𝑤) = 𝑎⊤
 𝑗𝑤,
 𝑅(𝑤) = 𝑏⊤𝑤
@@ -74,35 +74,37 @@ min
 max
 𝑤∈𝒲(𝐷)
 𝑅(𝑤).
-Support for a declared risk threshold ε requires U(D)<ε; evidence of exceeding it requires
-L(D)>ε. Otherwise the decision remains unresolved. An empty compatible set is reported
+Support for a declared risk threshold 𝜀requires U(D)<𝜀; evidence of exceeding it requires
+L(D)>𝜀. Otherwise the decision remains unresolved. An empty compatible set is reported
 as model–data incompatibility and is never treated as support. The strict inequalities are
 conservative at the boundary; the code adds a 10⁻¹² numerical margin.
 For general K, the risk endpoints follow from the Charnes–Cooper transformation [3]: put
-z=w/(sᵀw), t=1/(sᵀw), impose sᵀz=1, 1ᵀz=t, z≥0, t≥0 and l_j t≤a_jᵀz≤u_j t, then minimize
-or maximize bᵀz. The experiments use three classes. Eliminating the healthy-class weight
+z=w/(𝑠⊤𝑤), t=1/(𝑠⊤𝑤), impose 𝑠⊤𝑧= 1, 1⊤𝑧= 𝑡, z≥0, t≥0 and l_j t≤𝑎⊤
+𝑗𝑧≤u_j t, then minimize
+or maximize 𝑏⊤𝑧. The experiments use three classes. Eliminating the healthy-class weight
 leaves a two-dimensional simplex, which is intersected with confidence half-planes. A positive-
 denominator linear-fractional function attains an extremum at a polygon vertex.
 Thus no
 mixture grid is used to estimate the bounds.
 3. Identification and two-stage inference
-With exact pass probabilities q, write M as the matrix with rows 1ᵀand the observed a_jᵀ.
-Suppose a strictly positive mixture w₀ satisfies Mw₀=(1,qᵀ)ᵀand set R₀=R(w₀). Risk is constant
-over the compatible fiber if and only if b−R₀s belongs to the row space of M. Full identification
-of every mixture weight is sufficient but unnecessary. Conversely, a null-space direction v
-with (b−R₀s)ᵀv≠0 changes risk without changing any observed pass probability. Appendix A
-proves this elementary criterion. At boundary mixtures the corresponding feasible face must
-be used; the interior version is not asserted there.
-For the implemented two-stage procedure, allocate α/2 to each of two independent batches.
+With exact pass probabilities q, write M as the matrix with rows 1ᵀand the observed 𝑎⊤
+𝑗. Sup-
+pose a strictly positive mixture 𝑤0 satisfies M𝑤0=(1,qᵀ)ᵀand set 𝑅0=R(𝑤0). Risk is constant
+over the compatible fiber if and only if b−𝑅0s belongs to the row space of M. Full identifica-
+tion of every mixture weight is sufficient but unnecessary. Conversely, a null-space direction
+v with (b−𝑅0s)ᵀv≠0 changes risk without changing any observed pass probability. Appendix
+A proves this elementary criterion. At boundary mixtures the corresponding feasible face
+must be used; the interior version is not asserted there.
+For the implemented two-stage procedure, allocate 𝛼/2 to each of two independent batches.
 An audit with n observations and k passes receives the clipped interval k/n±h, where h is
-defined below [4]. Stage one uses the target continuous screen. The next audit is selected
 2
+defined below [4]. Stage one uses the target continuous screen. The next audit is selected
 from the first-stage feasible polygon. Conditional on the first-stage data, stage two uses fresh
 items and a fixed batch size. Hoeffding’s bound therefore applies conditionally to whichever
-audit was selected. A union bound gives at least 1−α probability that the true mixture remains
+audit was selected. A union bound gives at least 1−𝛼probability that the true mixture remains
 in both bands, provided it belongs to the catalog and the batch assumptions hold. On that
 event its risk lies between the optimized endpoints. A false support decision for a risk above
-ε consequently has probability at most α. This is not a distribution-free guarantee against an
+𝜀consequently has probability at most 𝛼. This is not a distribution-free guarantee against an
 omitted mechanism.
 ℎ(𝑛, 𝛿) = √log(2/𝛿)
 2𝑛
@@ -115,17 +117,16 @@ heuristic, not a proven minimax or sample-optimal design. There is no repeated o
 ping, no reuse of second-stage data to select its audit, and no claim that these fixed-batch
 intervals support unrestricted sequential monitoring.
 4. Synthetic experiment
-The catalog contains a healthy class H with no failures over the declared horizon, an
-exponential class E with cumulative hazard Λ_E(t)=log(2)t/60, and a Weibull class W with
-Λ_W(t)=log(2)(t/60)². Both fault-capable classes pass a continuous 60-unit target screen with
-probability one half. Under a full reset before a 120-unit mission their failure probabilities
-are 0.75 and 0.9375.
-The healthy class is an idealized finite-horizon reference, not an
+The catalog contains a healthy class H with no failures over the declared horizon, an ex-
+ponential class E with cumulative hazard Λ𝐸(𝑡) = log(2)𝑡/60, and a Weibull class W with
+Λ𝑊(𝑡) = log(2)(𝑡/60)2. Both fault-capable classes pass a continuous 60-unit target screen
+with probability one half. Under a full reset before a 120-unit mission their failure probabil-
+ities are 0.75 and 0.9375. The healthy class is an idealized finite-horizon reference, not an
 assertion about actual equipment.
-Let π be the fraction of fault-capable items and θ the Weibull fraction among them.
+Let 𝜋be the fraction of fault-capable items and 𝜃the Weibull fraction among them.
 The
-mixture is (1−π,π(1−θ),πθ). All θ values have the same continuous-screen pass probability
-1−π/2, while their mission risks differ as follows.
+mixture is (1−𝜋,𝜋(1−𝜃),𝜋𝜃). All 𝜃values have the same continuous-screen pass probability
+1−𝜋/2, while their mission risks differ as follows.
 𝑅(𝜋, 𝜃) = 𝜋(0.375 + 0.09375𝜃)
 1 −𝜋/2
 .
@@ -134,9 +135,9 @@ one unit for each of m−1 resets. Each session lasts (61−m)/m. Under full res
 vives all active exposure with probability exp[−log(2)(61−m)/60]; W survives with probability
 exp[−log(2)(61−m)²/(3600m)]. The resets change the diagnostic exposure, not the target-
 screen or mission definitions.
-We evaluate π∈{0.05,0.20,0.40}, θ∈{0,0.25,0.50,0.75,1}, and n∈{1,000,10,000,100,000} per
+We evaluate 𝜋∈{0.05,0.20,0.40}, 𝜃∈{0,0.25,0.50,0.75,1}, and n∈{1,000,10,000,100,000} per
 screening stage: 45 configurations with 1,000 replications each. Thresholds are fixed per
-prevalence at R(π,0.5), deliberately placing the unknown mixture on both sides of a decision
+prevalence at R(𝜋,0.5), deliberately placing the unknown mixture on both sides of a decision
 boundary. They are benchmark settings, not estimates of acceptable industrial risk. Each
 replication shares random numbers across comparison policies to reduce comparison noise.
 Seven policies are included: repeat the continuous screen and pool the two batches; fixed two-
@@ -147,8 +148,8 @@ Every policy has a maximum planned-time allowance of 120n units.
 Direct follow-up
 enrolls floor(2n/3) fresh items, reserving 60 screen units and 120 mission units per enrolled
 item. Mission failures are observed only among screen survivors and receive a 95% Hoeffding
-interval conditional on the survivor count. No credit is taken for early stopping or unused
 3
+interval conditional on the survivor count. No credit is taken for early stopping or unused
 mission reservations. This makes the direct comparator conservative in time consumption; it
 is not an optimized allocation policy.
 The program samples aggregate binomial counts by mode-centered probability recurrences
@@ -163,18 +164,18 @@ probability calibration, analytic extrema, feasible-set behavior, a sampler mean
 grid cross-check. The latter is a diagnostic check, not a numerical proof of general correct-
 ness.
 5. Results
-At π=0.20, exact knowledge of the continuous-screen pass probability 0.90 identifies the risk
+At 𝜋=0.20, exact knowledge of the continuous-screen pass probability 0.90 identifies the risk
 interval [1/12,5/48], or [8.3333%,10.4167%]. The 9.375% threshold lies inside it. Thus even
 unlimited observations from this unchanged screen do not determine the decision. Repeating
 the same screen produced no resolved decisions at n=100,000 in the five mixture settings
 shown in Table 1.
 Table 1 reports the proportion of all runs producing either support or rejection; unresolved
 and incompatible outcomes do not count as resolved decisions. Each entry uses 1,000 repli-
-cations and a maximum planned-time budget of 12,000,000 units. At θ=0.5, true risk equals
+cations and a maximum planned-time budget of 12,000,000 units. At 𝜃=0.5, true risk equals
 the threshold and non-resolution is expected from the conservative decision rule.
 Fault-
 mixture
-fraction θ
+fraction 𝜃
 Repeat
 Fixed 2
 Fixed 12
@@ -216,12 +217,12 @@ At the largest n, witness selection chose twelve sessions in every replication a
 fixed12 exactly. At lower n it sometimes selected other schedules and produced slightly dif-
 ferent interval widths, but its decision-resolution rates equaled fixed12 across all 45 configu-
 rations. The experiment therefore provides no evidence of improved resolution from adaptive
-selection over this strong fixed comparator. At π=0.20 and θ=0.5, the selected-audit mean
+selection over this strong fixed comparator. At 𝜋=0.20 and 𝜃=0.5, the selected-audit mean
 width was 0.0133849 versus 0.0180330 for fixed2; the paired difference was −0.00464811
 with Monte Carlo standard error 2.45×10⁻⁷. That improvement over fixed2 must not be pre-
 sented as improvement over fixed12.
-Direct follow-up resolved 37.1% versus 10.7% of decisions at θ=0.25, and 40.1% versus 7.0%
-at θ=0.75. These comparisons concern this catalog, horizon, cost convention and confidence
+Direct follow-up resolved 37.1% versus 10.7% of decisions at 𝜃=0.25, and 40.1% versus 7.0%
+at 𝜃=0.75. These comparisons concern this catalog, horizon, cost convention and confidence
 construction. They show why direct measurement of the target outcome is an essential com-
 parator; they do not prove its universal dominance.
 Across the 45 in-model configurations, the six interval procedures had empirical coverage
@@ -232,7 +233,7 @@ errors in 1,000 independent replications, the one-sided 95% binomial upper limit
 imately 0.299%. Correlated policy records must not be pooled as independent trials. The
 4
 point-estimate comparator, which always decides and has no confidence interval, falsely sup-
-ported the unsafe population in 44.1% of runs at n=1,000, π=0.05 and θ=0.75.
+ported the unsafe population in 44.1% of runs at n=1,000, 𝜋=0.05 and 𝜃=0.75.
 6. An omitted reset mechanism
 The stress population contains 80% H and 20% W items whose age is retained across resets,
 while inference still assumes full resetting. This retained-age convention is an explicit model
@@ -278,49 +279,52 @@ evidence.
 5
 Appendix A. Proofs and exact checks
 A1. Vertex endpoint property
-Any point of a nonempty compact polytope is a convex combination of its vertices v_i, with
-weights λ_i. When sᵀv_i>0, R(Σλ_i v_i) is the weighted average of R(v_i), using normalized
-weights λ_i sᵀv_i.
+Any point of a nonempty compact polytope is a convex combination of its vertices 𝑣𝑖, with
+weights 𝜆𝑖.
+When 𝑠⊤𝑣𝑖>0, R(Σ𝜆𝑖𝑣𝑖) is the weighted average of R(𝑣𝑖), using normalized
+weights 𝜆𝑖𝑠⊤𝑣𝑖.
 Its value lies between the smallest and largest vertex risks.
 Therefore
 polygon-vertex evaluation gives the sharp endpoints for the three-class feasible set, up to
 floating-point arithmetic.
 A2. Fiber identification criterion
-Let d=b−R₀s. Since R(w₀)=R₀, dᵀw₀=0. If d belongs to the row space of M, every compatible w
-satisfies dᵀ(w−w₀)=0, so dᵀw=0 and R(w)=R₀. Conversely, if d is outside the row space, some
-v in null(M) has dᵀv≠0. Strict positivity of w₀ permits w₀±tv for sufficiently small positive
-t. Both mixtures are feasible, preserve the observations and normalization, but their risk
-differences from R₀ have opposite signs because the denominators remain positive. Hence
-risk is not identified. The proof requires an interior mixture or its correctly restricted feasible
-face.
+Let d=b−𝑅0s. Since R(𝑤0)=𝑅0, 𝑑⊤𝑤0=0. If d belongs to the row space of M, every com-
+patible w satisfies dᵀ(w−𝑤0)=0, so 𝑑⊤𝑤=0 and R(w)=𝑅0. Conversely, if d is outside the row
+space, some v in null(M) has 𝑑⊤𝑣≠0. Strict positivity of 𝑤0 permits 𝑤0±tv for sufficiently
+small positive t. Both mixtures are feasible, preserve the observations and normalization, but
+their risk differences from 𝑅0 have opposite signs because the denominators remain positive.
+Hence risk is not identified. The proof requires an interior mixture or its correctly restricted
+feasible face.
 A3. Two-stage error control
-Let E₁ denote coverage of the first batch’s pass probability and E₂ coverage of the second
-batch’s selected-audit probability. Hoeffding’s inequality gives P(E₁ᶜ)≤α/2. Fresh sampling
-after audit selection gives P(E₂ᶜ| D₁)≤α/2 for every first-stage history under the stated model.
-Averaging over D₁ and taking a union bound gives P(E₁∩E₂)≥1−α. If the catalog is correct, the
-true mixture then belongs to the feasible set, so L≤R≤U. A support verdict with R>ε implies
-a coverage failure and has probability at most α. This is control for the declared two-stage
-procedure, not an anytime-valid sequence.
+Let 𝐸1 denote coverage of the first batch’s pass probability and 𝐸2 coverage of the second
+batch’s selected-audit probability. Hoeffding’s inequality gives P(𝐸1ᶜ)≤𝛼/2. Fresh sampling
+after audit selection gives P(𝐸2ᶜ| D₁)≤𝛼/2 for every first-stage history under the stated model.
+Averaging over D₁ and taking a union bound gives P(𝐸1∩𝐸2)≥1−𝛼. If the catalog is correct,
+the true mixture then belongs to the feasible set, so L≤R≤U. A support verdict with R>𝜀
+implies a coverage failure and has probability at most 𝛼. This is control for the declared
+two-stage procedure, not an anytime-valid sequence.
 A4. Exact baseline range
-For a continuous-screen pass probability of 0.90,
-w_E+w_W=0.20.
-The numerator
-0.375w_E+0.46875w_W ranges from 0.075 to 0.09375, while the denominator is 0.90.
-Thus the endpoints are 1/12 and 5/48.
-No number of repetitions of that identical binary
-screen changes this exact range.
+For a continuous-screen pass probability of 0.90, 𝑤𝐸+𝑤𝑊=0.20. The numerator 0.375𝑤𝐸+0.46875𝑤𝑊
+ranges from 0.075 to 0.09375, while the denominator is 0.90. Thus the endpoints are 1/12
+and 5/48. No number of repetitions of that identical binary screen changes this exact range.
 A5. Cross-catalog observational alias
-Let A=exp[−log(2)49/60], B=exp[−log(2)49²/(3600×12)] and C=exp[−log(2)49²/3600]. The
-observed stress audit probability is 0.8+0.2C. Setting θ=(C−A)/(B−A) produces the same
-probability under the full-reset mixture with weights 0.8, 0.2(1−θ), 0.2θ*. Both populations
-also have continuous-screen pass probability 0.90. Their two independent binomial count
-laws therefore coincide for every pair of sample sizes. Their mission risks differ as calculated
-in Section 6, proving that those observations alone cannot validate the extrapolation.
+Define the three audit survival probabilities by
+𝐴= exp[−log(2) 49/60],
+𝐵= exp[−log(2) 492/(3600 ⋅12)],
+𝐶= exp[−log(2) 492/3600].
+The observed stress audit probability is 0.8 + 0.2𝐶.
+Set 𝜃⋆= (𝐶−𝐴)/(𝐵−𝐴).
+A full-
+reset population with weights 0.8, 0.2(1 −𝜃⋆) and 0.2𝜃⋆produces the same audit probability.
+Both populations also have continuous-screen pass probability 0.90. Their two independent
+binomial count laws therefore coincide for every pair of sample sizes. Their mission risks
+differ as calculated in Section 6, proving that those observations alone cannot validate the
+extrapolation.
+6
 Statements and Declarations
 Ethical considerations
 This mathematical and computational study used synthetic data only. It involved no human
 participants, personal data, animals or physical equipment experiments.
-6
 Consent to participate
 Not applicable.
 Consent for publication
@@ -349,10 +353,11 @@ https://doi.org/10.1093/biomet/62.1.57
 3. Charnes A, Cooper WW. Programming with linear fractional functionals. Naval Research
 Logistics Quarterly. 1962;9(3–4):181–186.
 https://doi.org/10.1002/nav.3800090303
+7
 4. Hoeffding W. Probability inequalities for sums of bounded random variables. Journal of
 the American Statistical Association. 1963;58(301):13–30.
 https://doi.org/10.1080/01621459.1963.10500830
 5. Kijima M. Some results for repairable systems with general repair. Journal of Applied
 Probability. 1989;26(1):89–102.
 https://doi.org/10.2307/3214319
-7
+8
