@@ -1,0 +1,57 @@
+name: Expanded mission-risk evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: ['mission-risk/submission-package']
+    paths: ['mission_risk/evidence_v3/run_evidence.py', 'mission_risk/evidence_v3/audit_evidence.py', 'mission_risk/evidence_v3/requirements.txt', '.github/workflows/mission-risk-evidence.yml']
+permissions:
+  contents: write
+concurrency:
+  group: mission-risk-evidence-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install pinned analysis dependencies
+        run: python -m pip install -r mission_risk/evidence_v3/requirements.txt
+      - name: Execute every declared world and retain counts
+        run: python mission_risk/evidence_v3/run_evidence.py
+      - name: Check all outputs and regenerate selected raw counts
+        run: |
+          python mission_risk/evidence_v3/audit_evidence.py
+          echo "$GITHUB_SHA" > mission_risk/evidence_v3/execution/INPUT_COMMIT.txt
+          python -m pip freeze > mission_risk/evidence_v3/execution/environment.txt
+      - name: Save generated evidence on the authorized study branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add mission_risk/evidence_v3/execution
+          if ! git diff --cached --quiet; then
+            git commit -m 'Execute expanded mission-risk evidence and retain raw counts [skip ci]'
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - name: Upload complete evidence including raw counts
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: mission-risk-expanded-evidence
+          retention-days: 30
+          if-no-files-found: error
+          path: |
+            mission_risk/evidence_v3/execution/
+            mission_risk/evidence_v3/run_evidence.py
+            mission_risk/evidence_v3/audit_evidence.py
+            mission_risk/evidence_v3/README.md
+            mission_risk/evidence_v3/requirements.txt
