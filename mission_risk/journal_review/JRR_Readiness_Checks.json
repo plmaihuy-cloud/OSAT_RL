@@ -1,0 +1,63 @@
+{
+  "target_journal": "Proceedings of the Institution of Mechanical Engineers, Part O: Journal of Risk and Reliability",
+  "article_type": "Original Research Article",
+  "recommended_title": "Limits of mission-risk identification in reset-based acceptance testing",
+  "main_words_whitespace": 4940,
+  "abstract_words": 156,
+  "main_figures": 7,
+  "main_tables": 3,
+  "supplementary_tables": 1,
+  "artwork": [
+    {
+      "file": "fig1_pass_equivalence.pdf",
+      "vector_drawings": 211,
+      "preview_dpi": 300,
+      "eps": "fig1_pass_equivalence.eps"
+    },
+    {
+      "file": "fig2_resolution.pdf",
+      "vector_drawings": 261,
+      "preview_dpi": 300,
+      "eps": "fig2_resolution.eps"
+    },
+    {
+      "file": "fig3_misspecification.pdf",
+      "vector_drawings": 158,
+      "preview_dpi": 300,
+      "eps": "fig3_misspecification.eps"
+    },
+    {
+      "file": "fig4_design_identification.pdf",
+      "vector_drawings": 344,
+      "preview_dpi": 300,
+      "eps": "fig4_design_identification.eps"
+    },
+    {
+      "file": "fig5_sampled_power.pdf",
+      "vector_drawings": 220,
+      "preview_dpi": 300,
+      "eps": "fig5_sampled_power.eps"
+    },
+    {
+      "file": "fig6_grid_contrasts.pdf",
+      "vector_drawings": 561,
+      "preview_dpi": 300,
+      "eps": "fig6_grid_contrasts.eps"
+    },
+    {
+      "file": "fig7_assumption_stress.pdf",
+      "vector_drawings": 597,
+      "preview_dpi": 300,
+      "eps": "fig7_assumption_stress.eps"
+    }
+  ],
+  "minimum_coverage_simultaneous_mc_interval": [
+    0.9338523217485415,
+    0.9532654046838768
+  ],
+  "coverage_mc_family_size": 1890,
+  "numerical_data_changed": false,
+  "submission_status": "HOLD: nearest-work theorem-level comparison remains incomplete; do not label unconditionally ready to submit.",
+  "source_download_status": "HTTP 403 from the closest archive download in GitHub Actions; metadata is accessible.",
+  "portal_note": "Author completes final originality/exclusivity attestations and any required personal telephone field in the journal portal. No submission was performed."
+}

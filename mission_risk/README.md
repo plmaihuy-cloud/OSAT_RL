@@ -1,3 +1,11 @@
+# Journal-readiness review
+
+The recommended journal is **Journal of Risk and Reliability**, Original Research Article. The reviewed title is **Limits of mission-risk identification in reset-based acceptance testing**. See [journal_review/](journal_review/), the [reviewed manuscript](journal_review/JRR_Reviewed_Manuscript.pdf), and the [Vietnamese critical review](journal_review/JRR_Readiness_Review_VI.pdf).
+
+**Status: HOLD before submission recommendation.** Journal-format corrections are complete, but the nearest-work theorem-level comparison remains open. The public archive download returned HTTP 403 in the recorded source audit. No absolute-priority or acceptance claim is made. No journal submission has occurred. Numerical data remain unchanged.
+
+---
+
 # Current research version
 
 The expanded evidence version is in [evidence_v3/](evidence_v3/): [manuscript](evidence_v3/Mission_Risk_Evidence_Manuscript.pdf), [critical review](evidence_v3/Evidence_Review_VI.pdf), and [reproduction instructions](evidence_v3/README.md).
