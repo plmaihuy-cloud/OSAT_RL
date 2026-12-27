@@ -1,31 +1,19 @@
-# Author metadata and remaining declarations
+# Author declarations and submission status
 
-## Author information already supplied
-- Author: Mai Ngoc Huy.
-- Affiliation: WorldQuant University, Washington, DC 20002, USA.
-- Corresponding email: plmaihuy@gmail.com.
-- ORCID: 0009-0001-2812-2689.
-- Existing GitHub repository: https://github.com/plmaihuy-cloud/OSAT_RL.
-These fields were recovered from prior author-provided manuscript materials and have been populated in TITLE_PAGE.md and the cover letter. They are no longer treated as missing.
+Author: Mai Ngoc Huy
+Affiliation: WorldQuant University, Washington, DC 20002, USA
+Email: plmaihuy@gmail.com
+ORCID: 0009-0001-2812-2689
 
-## Study-specific declarations for author review
-The prior title page for the OSAT benchmark contains the following wording. It is provided here for review, not silently asserted as confirmed for this new study.
-
+## Study-specific declarations confirmed by the author
 Funding: This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
 
-Competing interests: Declarations of interest: none.
+Competing interests: The author declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.
 
-## Scope facts established in this study
-All numerical data are synthetic. No human-participant data, animal experiments, controller measurements, EtherCAT measurements or confidential industrial records were used.
+The author explicitly confirmed both declarations in this conversation for the present study.
 
-## AI assistance
-ChatGPT assisted with literature retrieval, mathematical exposition, source development, computational execution in JavaScript, and manuscript drafting. The author remains responsible for reviewing and approving the final work.
+## Submission
+The package is prepared for author submission to the Journal of Risk and Reliability as an Original Research Article. No manuscript has been submitted by the assistant. The author must make the journal's final originality, exclusivity and submission attestations in the portal.
 
-## Final submission actions
-- Confirm that the two study-specific declarations above apply to this paper.
-- Review the final author list, contributions and final manuscript.
-- Make the journal's originality and exclusivity declarations for this paper at submission.
-- Check the rendered manuscript and title-page files after a successful reproducibility run.
-
-## Technical status
-Author identity and the repository address are known. Authenticated repository access, a successful GitHub run, and inspected PDF/LaTeX exports remain unverified in this chat. Having a repository address does not establish that this study's files are present there.
+## Technical evidence
+The source and all numerical reference comparisons have passed on GitHub Actions. PDF preflight checks cover page bounds, replacement characters, author-metadata leakage and main-document anonymity. Final per-file page renders are provided alongside the submission files. These checks do not guarantee novelty, reviewer approval or acceptance.

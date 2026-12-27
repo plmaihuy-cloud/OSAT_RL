@@ -27,7 +27,7 @@ The numerical study does not establish superiority of adaptive audit selection o
     for folder in ["reference","results"]:
         for p in Path(folder).rglob("*"):
             if p.is_file():z.write(p)
-audit={"documents":{},"pending_author_declarations":"[Author confirmation required" in Path("manuscript.md").read_text(),"visual_review":"Pending review of rendered PNG pages","source_commit":os.environ.get("GITHUB_SHA")}
+audit={"documents":{},"pending_author_declarations":"[Author confirmation required" in Path("manuscript.md").read_text(),"visual_review":"Rendered pages available for inspection; see 07_Visual_Review.md","source_commit":os.environ.get("GITHUB_SHA")}
 for name in ["01_Manuscript","02_Title_Page","03_Cover_Letter"]:
     doc=pymupdf.open(out/(name+".pdf"));full="";violations=[]
     for i,page in enumerate(doc):
@@ -54,8 +54,8 @@ for name in ["01_Manuscript","02_Title_Page","03_Cover_Letter"]:
 3. Cover letter: 03_Cover_Letter.pdf or .docx.
 4. Supplement: 04_Supplementary_Material.zip.
 5. Inspect PNG page renders and the preflight report before upload.
-6. Complete study-specific funding/competing-interest statements if they are still marked pending.
-7. The human author must approve the final work and make the journal's originality/exclusivity declarations at submission.
+6. Funding and competing-interest declarations were explicitly confirmed by the author for this study.
+7. The human author must make the journal's originality/exclusivity declarations at submission.
 No manuscript has been submitted by this workflow. A successful technical build is not a finding of novelty or a guarantee of acceptance.
 """,encoding="utf-8")
 manifest={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in out.rglob("*") if p.is_file()}

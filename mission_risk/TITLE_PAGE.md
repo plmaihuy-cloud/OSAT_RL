@@ -18,10 +18,10 @@
 Source and synthetic reference data are supplied as supplementary material. The author repository contains the research on branch mission-risk/submission-package: https://github.com/plmaihuy-cloud/OSAT_RL/tree/mission-risk/submission-package/mission_risk
 
 ## Funding
-[Author confirmation required for this study.]
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
 
 ## Declaration of conflicting interest
-[Author confirmation required for this study.]
+The author declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.
 
 ## Acknowledgments and AI assistance
-ChatGPT assisted with literature retrieval, mathematical exposition, code development, numerical execution and drafting. Final author review and approval remain the responsibility of the human author.
+ChatGPT assisted with literature retrieval, mathematical exposition, code development, numerical execution and drafting. Responsibility for the final manuscript and its scientific claims rests with the human author.

@@ -26,7 +26,7 @@ $$
 p_j(w)=a_j^\top w,\qquad R(w)=\frac{b^\top w}{s^\top w}.
 $$
 
-Given pass-probability intervals [l_j,u_j], define the compatible population set and its risk range. A positive denominator is required throughout. In the experiments every target-screen pass probability is at least one half, preventing a zero-yield interpretation.
+Given pass-probability intervals [$l_j$,$u_j$], define the compatible population set and its risk range. A positive denominator is required throughout. In the experiments every target-screen pass probability is at least one half, preventing a zero-yield interpretation.
 
 $$
 \begin{aligned}
@@ -38,7 +38,7 @@ $$
 
 Support for a declared risk threshold $\varepsilon$ requires U(D)<$\varepsilon$; evidence of exceeding it requires L(D)>$\varepsilon$. Otherwise the decision remains unresolved. An empty compatible set is reported as model–data incompatibility and is never treated as support. The strict inequalities are conservative at the boundary; the code adds a 10⁻¹² numerical margin.
 
-For general K, the risk endpoints follow from the Charnes–Cooper transformation [3]: put z=w/($s^\top w$), t=1/($s^\top w$), impose $s^\top z=1$, $\mathbf{1}^\top z=t$, z≥0, t≥0 and l_j t≤$a_j^\top z$≤u_j t, then minimize or maximize $b^\top z$. The experiments use three classes. Eliminating the healthy-class weight leaves a two-dimensional simplex, which is intersected with confidence half-planes. A positive-denominator linear-fractional function attains an extremum at a polygon vertex. Thus no mixture grid is used to estimate the bounds.
+For general K, the risk endpoints follow from the Charnes–Cooper transformation [3]: put z=w/($s^\top w$), t=1/($s^\top w$), impose $s^\top z=1$, $\mathbf{1}^\top z=t$, z≥0, t≥0 and $l_j$ t≤$a_j^\top z$≤$u_j$ t, then minimize or maximize $b^\top z$. The experiments use three classes. Eliminating the healthy-class weight leaves a two-dimensional simplex, which is intersected with confidence half-planes. A positive-denominator linear-fractional function attains an extremum at a polygon vertex. Thus no mixture grid is used to estimate the bounds.
 
 # 3. Identification and two-stage inference
 
@@ -148,16 +148,16 @@ Not applicable.
 Not applicable.
 
 ## Funding
-[Author confirmation required for this study.]
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
 
 ## Declaration of conflicting interest
-[Author confirmation required for this study.]
+The author declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.
 
 ## Data availability
 The executable source, synthetic reference summaries and reproduction instructions are supplied as supplementary material. The observed data are simulated binomial counts, not controller or EtherCAT measurements.
 
 ## Use of AI assistance
-ChatGPT assisted with literature retrieval, mathematical exposition, code development, numerical execution in a JavaScript tool runtime, and manuscript drafting. The code was subsequently executed and checked against the reference summaries on GitHub Actions. Final author review and responsibility remain with the human author.
+ChatGPT assisted with literature retrieval, mathematical exposition, code development, numerical execution in a JavaScript tool runtime, and manuscript drafting. The code was subsequently executed and checked against the reference summaries on GitHub Actions. Responsibility for the final manuscript and its scientific claims rests with the human author.
 
 # References
 
