@@ -1,0 +1,60 @@
+name: Read closest public research archive
+on:
+  push:
+    branches: ['mission-risk/submission-package']
+    paths: ['.github/workflows/mission-risk-upstream-audit.yml']
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pymupdf==1.26.6
+      - name: Read licensed source without executing third-party code
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import urllib.request,io,zipfile,json,hashlib,pathlib,subprocess,os
+          import pymupdf
+          source='https://data.mendeley.com/public-files/datasets/43whfyhkxd/files/f2023914-61fe-4803-87fa-a0e9c3260bac/file_downloaded'
+          report={'source':source,'doi':'10.17632/43whfyhkxd.1','attribution':'Ibrahim A. Nafisah, Thamer Manshi, Mohamed Kayid, Mendeley Data V1, 7 December 2026','license':'CC BY 4.0 as stated on the dataset landing page','third_party_code_executed':False}
+          root=pathlib.Path('mission_risk/review_audit');root.mkdir(exist_ok=True)
+          try:
+              with urllib.request.urlopen(source,timeout=45) as response:raw=response.read(10000000)
+              z=zipfile.ZipFile(io.BytesIO(raw));members=z.infolist()
+              assert len(members)<=500 and sum(x.file_size for x in members)<50000000
+              text=[];index=[]
+              for entry in members:
+                  if entry.is_dir():continue
+                  content=z.read(entry)
+                  index.append({'path':entry.filename,'bytes':len(content),'sha256':hashlib.sha256(content).hexdigest()})
+                  suffix=pathlib.PurePosixPath(entry.filename).suffix.lower()
+                  if suffix in ['.md','.txt','.tex','.py','.csv','.tsv','.json','.yml','.yaml']:
+                      text.append({'path':entry.filename,'text':content.decode('utf-8',errors='replace')})
+                  elif suffix=='.pdf':
+                      pdf=pymupdf.open(stream=content,filetype='pdf');text.append({'path':entry.filename,'text':'\n'.join(p.get_text() for p in pdf)})
+              payload={'content':json.dumps({'attribution':report,'files':text},ensure_ascii=False),'encoding':'utf-8'}
+              pathlib.Path('/tmp/upstream-blob.json').write_text(json.dumps(payload))
+              result=subprocess.check_output(['gh','api','--method','POST','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs','--input','/tmp/upstream-blob.json','--jq','.sha'],text=True).strip()
+              report.update(status='read',archive_sha256=hashlib.sha256(raw).hexdigest(),files=index,readable_git_blob_sha=result)
+          except Exception as error:
+              report.update(status='unavailable',error=str(error))
+          (root/'UPSTREAM_AUDIT.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps({'status':report['status'],'readable_git_blob_sha':report.get('readable_git_blob_sha'),'error':report.get('error')}))
+          PY
+      - name: Retain audit index and licensed-source attribution
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add mission_risk/review_audit/UPSTREAM_AUDIT.json
+          git commit -m 'Record closest public archive inspection and provenance [skip ci]'
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
