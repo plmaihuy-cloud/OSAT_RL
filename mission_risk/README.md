@@ -1,3 +1,15 @@
+# Current scientific version
+
+The current academic revision is in [academic_revision/](academic_revision/). Read its [revised manuscript](academic_revision/Mission_Risk_Revised.pdf), [novelty review](academic_revision/Academic_Novelty_Review_VI.pdf), and [reproduction instructions](academic_revision/README.md).
+
+It adds an explicit equivalence family, a correct-catalog nonidentifiability regime, exposure-diversification calculations, four figures and three tables. It retracts any interpretation of the selected-audit heuristic as superior to fixed12. The revision was executed and rendered locally. Priority and selective-journal acceptance are not established. No manuscript has been submitted.
+
+The earlier submission directory and archive below are preserved as version 1 for traceability. Their successful GitHub workflow does not certify the entire new revision. Use the academic revision as the current manuscript.
+
+---
+
+## Archived version 1 instructions
+
 # Pass-rate equivalence and mission-risk bounds
 
 This repository branch contains a computational research article and its reproducibility supplement. All observations are synthetic binomial counts; no controller or EtherCAT data are used.

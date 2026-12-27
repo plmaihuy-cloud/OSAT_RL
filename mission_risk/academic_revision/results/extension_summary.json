@@ -1,0 +1,51 @@
+{
+  "family_cases": 14400,
+  "maximum_observation_residual": 1.1102230246251565e-16,
+  "minimum_absolute_risk_gap": 2.8165589385099524e-12,
+  "lp_vertex_enumeration_max_error": 1.3877787807814457e-16,
+  "checks": "passed",
+  "exact_designs": [
+    {
+      "design": "Zero overhead, split-only",
+      "n": "exact",
+      "allocation": "[1, 1, 1]",
+      "planned_time_per_base_n": 180,
+      "rank": 3,
+      "condition_number": null,
+      "lower": 0.08333333333333329,
+      "upper": 0.11067708333333327,
+      "width": 0.027343749999999986,
+      "true_risk": 0.11067708333333333,
+      "decision": "unresolved"
+    },
+    {
+      "design": "Unit overhead, split-only",
+      "n": "exact",
+      "allocation": "[1, 1, 1]",
+      "planned_time_per_base_n": 180,
+      "rank": 4,
+      "condition_number": 195.78788325895218,
+      "lower": 0.11067708333333327,
+      "upper": 0.11067708333333327,
+      "width": 0.0,
+      "true_risk": 0.11067708333333333,
+      "decision": "reject"
+    },
+    {
+      "design": "Zero overhead, varied exposure",
+      "n": "exact",
+      "allocation": "[1, 1, 2]",
+      "planned_time_per_base_n": 180,
+      "rank": 4,
+      "condition_number": 41.34948095798129,
+      "lower": 0.11067708333333327,
+      "upper": 0.11067708333333327,
+      "width": 0.0,
+      "true_risk": 0.11067708333333333,
+      "decision": "reject"
+    }
+  ],
+  "planning_rows": 18,
+  "exact_interval_sensitivity_rows": 15,
+  "scope": "Population-centered Hoeffding bands and exact-binomial intervals at rounded expected counts are deterministic planning illustrations, not Monte Carlo power estimates."
+}
