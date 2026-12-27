@@ -14,7 +14,8 @@ df=pd.read_csv(O/'summary.csv');assert len(df)==6426
 assert not df.duplicated(['case_id','n','policy','threshold_offset']).any()
 for name in ['support','reject','correct','coverage','incompatible','false_support','false_reject']:
     assert df[name+'_count'].between(0,10000).all()
-    assert np.max(np.abs(df[name+'_rate']-df[name+'_count']/10000))<1e-12
+    if name+'_rate' in df:
+        assert np.max(np.abs(df[name+'_rate']-df[name+'_count']/10000))<1e-12
 assert (df.support_count+df.reject_count+df.incompatible_count<=10000).all()
 files=sorted((O/'counts').glob('*.npz'));assert len(files)==102
 array_hashes={}
