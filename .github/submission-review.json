@@ -1,0 +1,22 @@
+{
+  "pdf_sha256": {
+    "02_Title_Page.pdf": "8281b82bd82ac4096362747c12eac3f48a13bde863ca5994bee91e32d5205a7a",
+    "01_Manuscript.pdf": "8c4369972d6090c3d6d276167951df3e2f920020f836e074fa31fda4c57b25ed",
+    "03_Cover_Letter.pdf": "9d7af41a2de36bae5587563e0f18ba3d0d3c4a5e22690f5f2e5162bcac3d5341"
+  },
+  "source_commit": "468fb5c337a3b40031f8e16f32af360c17a71a3b",
+  "reviewer": "Assistant visual formatting review",
+  "reviewed_pages": {
+    "01_Manuscript": 8,
+    "02_Title_Page": 1,
+    "03_Cover_Letter": 1
+  },
+  "findings": [
+    "All rendered PDF pages inspected.",
+    "Displayed equations, Table 1, declarations and references readable.",
+    "No clipped content, page-boundary overflow or overlapping text observed.",
+    "Author identity absent from main manuscript and present on separate title page.",
+    "Study-specific funding and competing-interest statements explicitly confirmed by the author."
+  ],
+  "scope": "Formatting and submission-file preparation; not journal peer review or an acceptance decision."
+}

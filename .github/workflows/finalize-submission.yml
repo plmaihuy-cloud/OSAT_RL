@@ -1,0 +1,33 @@
+name: Finalize reviewed submission package
+on:
+  push:
+    branches: ['mission-risk/**']
+    paths: ['.github/scripts/finalize_submission.py', '.github/submission-review.json', '.github/workflows/finalize-submission.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Verify reviewed files and finalize archive
+        run: python3 .github/scripts/finalize_submission.py
+      - name: Save final archive and review record
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mission_risk/submission mission_risk/JRR_Submission_Package.zip
+          if ! git diff --cached --quiet; then
+            git commit -m "Finalize visually reviewed submission archive [skip ci]"
+            git push origin HEAD:mission-risk/submission-package
+          fi
+      - uses: actions/upload-artifact@v7
+        with:
+          name: JRR-Final-Submission-Package
+          retention-days: 30
+          if-no-files-found: error
+          path: |
+            mission_risk/JRR_Submission_Package.zip
+            mission_risk/submission/
