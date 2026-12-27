@@ -7,8 +7,12 @@ The manuscript examines a specific limitation of binary screening evidence: popu
 The study is mathematical and computational. It does not claim validation on controllers or EtherCAT hardware, a new general linear-fractional optimization method, or superiority of adaptive audit selection. The accompanying source and synthetic reference data support reproducibility.
 
 Sincerely,
+
 Mai Ngoc Huy
+
 WorldQuant University, Washington, DC 20002, USA
+
 plmaihuy@gmail.com
+
 ORCID: 0009-0001-2812-2689
 
