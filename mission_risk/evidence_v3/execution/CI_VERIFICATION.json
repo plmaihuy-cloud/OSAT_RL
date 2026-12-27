@@ -1,0 +1,11 @@
+{
+  "run_id": 52125161783,
+  "conclusion": "success",
+  "data_commit": "c0b5e7f6d7fa383db03277f67ccf2077bdfe0c13",
+  "runner_sha256": "a9b8fed6bab1b85fbf51326ef7ca56b7f1d8938c22c316f9321d1b1e08a1ab91",
+  "protocol_sha256": "105efbd6b34a78a76b0379913e342f13e4e431ad8766cac5ec51b40c8c78c869",
+  "matching_count_arrays": 102,
+  "local_and_github_counts_identical": true,
+  "github_max_lp_error": 6.245004513516506e-16,
+  "numerical_validation_only": true
+}

@@ -1,0 +1,13 @@
+kind,policy,min_coverage,max_false_support,max_incompatibility
+dependent_batches,direct__clopper_pearson,0.0493,0.4469,0.0
+dependent_batches,diversified__clopper_pearson,0.018,0.0892,0.8388
+dependent_batches,split_unit__clopper_pearson,0.0181,0.1469,0.9082
+dependent_batches,split_zero__clopper_pearson,0.0185,0.0148,0.9494
+omitted_partial_reset,direct__clopper_pearson,0.9466,0.0,0.0
+omitted_partial_reset,diversified__clopper_pearson,0.055,0.0006,0.0003
+omitted_partial_reset,split_unit__clopper_pearson,0.0,0.0,1.0
+omitted_partial_reset,split_zero__clopper_pearson,0.0,0.0,1.0
+wrong_component_laws,direct__clopper_pearson,0.9449,0.0,0.0
+wrong_component_laws,diversified__clopper_pearson,0.0293,0.0316,0.0
+wrong_component_laws,split_unit__clopper_pearson,0.951,0.0003,0.0
+wrong_component_laws,split_zero__clopper_pearson,0.9919,0.0,0.0006

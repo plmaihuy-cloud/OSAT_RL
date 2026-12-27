@@ -1,0 +1,8 @@
+policy,min,max
+direct__clopper_pearson,0.946,0.974
+diversified__clopper_pearson,0.9472,1.0
+diversified__hoeffding,0.9999,1.0
+split_unit__clopper_pearson,0.9441,1.0
+split_unit__hoeffding,0.9998,1.0
+split_zero__clopper_pearson,0.9468,1.0
+split_zero__hoeffding,0.9998,1.0

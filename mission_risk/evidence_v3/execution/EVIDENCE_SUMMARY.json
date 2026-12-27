@@ -1,0 +1,286 @@
+{
+  "full_run": {
+    "protocol_sha256": "105efbd6b34a78a76b0379913e342f13e4e431ad8766cac5ec51b40c8c78c869",
+    "reps": 10000,
+    "worlds": 102,
+    "in_catalog_worlds": 90,
+    "stress_worlds": 12,
+    "independent_world_sample_size_configurations": 306,
+    "replicate_configuration_runs": 3060000,
+    "policy_interval_evaluations": 21420000,
+    "summary_rows": 6426,
+    "paired_contrast_rows": 3672,
+    "lp_endpoint_pairs_checked": 1224,
+    "max_lp_vertex_discrepancy": 6.245004513516506e-16,
+    "all_checks_passed": true,
+    "elapsed_seconds": 251.0,
+    "raw_counts_bytes": 42014072,
+    "counts_semantics": "Synthetic batch counts. Shared among interval methods and thresholds; policy evaluations are not independent experiments.",
+    "smallest_pointwise_precision_example": [
+      0.4901513805899805,
+      0.5098486194100196
+    ]
+  },
+  "simultaneous_paired_mc_radius": 0.04877985487033416,
+  "simultaneous_paired_contrasts": 3672,
+  "in_catalog_simultaneous_false_support_max_upper": 0.0366853302520265,
+  "contrast_overview": [
+    {
+      "candidate": "diversified__clopper_pearson",
+      "comparator": "direct__clopper_pearson",
+      "contrasts": 180,
+      "min_difference": -0.9756,
+      "median_difference": -0.00135,
+      "max_difference": 0.0006,
+      "simultaneous_positive": 0,
+      "simultaneous_negative": 34
+    },
+    {
+      "candidate": "diversified__clopper_pearson",
+      "comparator": "split_unit__clopper_pearson",
+      "contrasts": 180,
+      "min_difference": -0.091,
+      "median_difference": 5e-05,
+      "max_difference": 0.999,
+      "simultaneous_positive": 47,
+      "simultaneous_negative": 1
+    },
+    {
+      "candidate": "diversified__clopper_pearson",
+      "comparator": "split_zero__clopper_pearson",
+      "contrasts": 180,
+      "min_difference": -0.0162,
+      "median_difference": 0.0002,
+      "max_difference": 1.0,
+      "simultaneous_positive": 49,
+      "simultaneous_negative": 0
+    },
+    {
+      "candidate": "diversified__hoeffding",
+      "comparator": "direct__clopper_pearson",
+      "contrasts": 180,
+      "min_difference": -1.0,
+      "median_difference": -0.06684999999999999,
+      "max_difference": 0.0003,
+      "simultaneous_positive": 0,
+      "simultaneous_negative": 93
+    },
+    {
+      "candidate": "diversified__hoeffding",
+      "comparator": "split_unit__hoeffding",
+      "contrasts": 180,
+      "min_difference": -0.0927,
+      "median_difference": 0.0,
+      "max_difference": 0.9845,
+      "simultaneous_positive": 19,
+      "simultaneous_negative": 2
+    },
+    {
+      "candidate": "diversified__hoeffding",
+      "comparator": "split_zero__hoeffding",
+      "contrasts": 180,
+      "min_difference": -0.1684,
+      "median_difference": 0.0,
+      "max_difference": 0.9999,
+      "simultaneous_positive": 12,
+      "simultaneous_negative": 10
+    }
+  ],
+  "focus_case_63": [
+    {
+      "n": 1000,
+      "policy": "split_zero__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.0001,
+      "correct_mc_low": 2.5317775934746866e-06,
+      "correct_mc_high": 0.000557036997947
+    },
+    {
+      "n": 1000,
+      "policy": "split_unit__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.0001,
+      "correct_mc_low": 2.5317775934746866e-06,
+      "correct_mc_high": 0.000557036997947
+    },
+    {
+      "n": 1000,
+      "policy": "diversified__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.0041,
+      "correct_mc_low": 0.0029437890949241,
+      "correct_mc_high": 0.0055580447366778
+    },
+    {
+      "n": 1000,
+      "policy": "direct__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.0654,
+      "correct_mc_low": 0.060631484684958,
+      "correct_mc_high": 0.0704234769189292
+    },
+    {
+      "n": 10000,
+      "policy": "split_zero__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.0,
+      "correct_mc_low": 0.0,
+      "correct_mc_high": 0.0003688199146187
+    },
+    {
+      "n": 10000,
+      "policy": "split_unit__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.0002,
+      "correct_mc_low": 2.422184564042985e-05,
+      "correct_mc_high": 0.0007222800577237
+    },
+    {
+      "n": 10000,
+      "policy": "diversified__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.0499,
+      "correct_mc_low": 0.0457140205297117,
+      "correct_mc_high": 0.0543505112552965
+    },
+    {
+      "n": 10000,
+      "policy": "direct__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.3305,
+      "correct_mc_low": 0.3212809190319675,
+      "correct_mc_high": 0.3398178879070893
+    },
+    {
+      "n": 100000,
+      "policy": "split_zero__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.0,
+      "correct_mc_low": 0.0,
+      "correct_mc_high": 0.0003688199146187
+    },
+    {
+      "n": 100000,
+      "policy": "split_unit__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.0022,
+      "correct_mc_low": 0.001379225911255,
+      "correct_mc_high": 0.0033289428799972
+    },
+    {
+      "n": 100000,
+      "policy": "diversified__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.8557,
+      "correct_mc_low": 0.848659277253247,
+      "correct_mc_high": 0.8625328757144738
+    },
+    {
+      "n": 100000,
+      "policy": "direct__clopper_pearson",
+      "truth": 0.1106770833333333,
+      "epsilon": 0.1056770833333333,
+      "correct_rate": 0.9981,
+      "correct_mc_low": 0.9970344978517348,
+      "correct_mc_high": 0.9988557003646984
+    }
+  ],
+  "stress_overview": [
+    {
+      "kind": "dependent_batches",
+      "policy": "direct__clopper_pearson",
+      "min_coverage": 0.0493,
+      "max_false_support": 0.4469,
+      "max_incompatibility": 0.0
+    },
+    {
+      "kind": "dependent_batches",
+      "policy": "diversified__clopper_pearson",
+      "min_coverage": 0.018,
+      "max_false_support": 0.0892,
+      "max_incompatibility": 0.8388
+    },
+    {
+      "kind": "dependent_batches",
+      "policy": "split_unit__clopper_pearson",
+      "min_coverage": 0.0181,
+      "max_false_support": 0.1469,
+      "max_incompatibility": 0.9082
+    },
+    {
+      "kind": "dependent_batches",
+      "policy": "split_zero__clopper_pearson",
+      "min_coverage": 0.0185,
+      "max_false_support": 0.0148,
+      "max_incompatibility": 0.9494
+    },
+    {
+      "kind": "omitted_partial_reset",
+      "policy": "direct__clopper_pearson",
+      "min_coverage": 0.9466,
+      "max_false_support": 0.0,
+      "max_incompatibility": 0.0
+    },
+    {
+      "kind": "omitted_partial_reset",
+      "policy": "diversified__clopper_pearson",
+      "min_coverage": 0.055,
+      "max_false_support": 0.0006,
+      "max_incompatibility": 0.0003
+    },
+    {
+      "kind": "omitted_partial_reset",
+      "policy": "split_unit__clopper_pearson",
+      "min_coverage": 0.0,
+      "max_false_support": 0.0,
+      "max_incompatibility": 1.0
+    },
+    {
+      "kind": "omitted_partial_reset",
+      "policy": "split_zero__clopper_pearson",
+      "min_coverage": 0.0,
+      "max_false_support": 0.0,
+      "max_incompatibility": 1.0
+    },
+    {
+      "kind": "wrong_component_laws",
+      "policy": "direct__clopper_pearson",
+      "min_coverage": 0.9449,
+      "max_false_support": 0.0,
+      "max_incompatibility": 0.0
+    },
+    {
+      "kind": "wrong_component_laws",
+      "policy": "diversified__clopper_pearson",
+      "min_coverage": 0.0293,
+      "max_false_support": 0.0316,
+      "max_incompatibility": 0.0
+    },
+    {
+      "kind": "wrong_component_laws",
+      "policy": "split_unit__clopper_pearson",
+      "min_coverage": 0.951,
+      "max_false_support": 0.0003,
+      "max_incompatibility": 0.0
+    },
+    {
+      "kind": "wrong_component_laws",
+      "policy": "split_zero__clopper_pearson",
+      "min_coverage": 0.9919,
+      "max_false_support": 0.0,
+      "max_incompatibility": 0.0006
+    }
+  ],
+  "scope": "Finite prespecified synthetic grid only. No universal design superiority, industrial prevalence, or priority claim."
+}

@@ -32,3 +32,19 @@ The planned exposure-time budget is 180n. Direct follow-up reserves both screeni
 Coverage for a specified catalog is distinct from robustness to omitted reset mechanisms, dependent batches, or wrong component laws. Stress outcomes must be reported even when unfavorable. More simulation does not repair a structural identification failure or establish that similar theory has not appeared in the literature.
 
 The previous academic revision remains in `../academic_revision/`. The expanded manuscript and evidence report will distinguish the prior deterministic planning illustration from the newly sampled Monte Carlo experiment.
+
+## Build the expanded manuscript and archive
+
+From this directory, after the complete run and audit, install Pandoc, XeLaTeX and DejaVu fonts, then run:
+
+```bash
+python build_evidence.py --pdf
+python qa_pdfs.py
+python pack_evidence.py
+```
+
+The default baseline is `../academic_revision/`, supplied in the downloadable archive and the repository. The build creates a 7-figure, 4-table manuscript and a Vietnamese critical review. The archive retains raw integer counts and SHA256 hashes for every member.
+
+The numerical workflow and its raw-count audit run on GitHub Actions. PDFs are separately built and visually checked in the working environment; a successful numerical workflow is not peer review or a priority certificate. A close public research archive dated 7 December 2026 (DOI 10.17632/43whfyhkxd.1) overlaps the broad motivation. Its accompanying theorem-level comparison is incomplete and is explicitly identified as such in the manuscript.
+
+Verified numerical run: https://github.com/plmaihuy-cloud/OSAT_RL/actions/runs/52125161783 . All 102 raw count-array hashes match the local execution; see `execution/CI_VERIFICATION.json`.

@@ -1,10 +1,12 @@
-# Current scientific version
+# Current research version
 
-The current academic revision is in [academic_revision/](academic_revision/). Read its [revised manuscript](academic_revision/Mission_Risk_Revised.pdf), [novelty review](academic_revision/Academic_Novelty_Review_VI.pdf), and [reproduction instructions](academic_revision/README.md).
+The expanded evidence version is in [evidence_v3/](evidence_v3/): [manuscript](evidence_v3/Mission_Risk_Evidence_Manuscript.pdf), [critical review](evidence_v3/Evidence_Review_VI.pdf), and [reproduction instructions](evidence_v3/README.md).
 
-It adds an explicit equivalence family, a correct-catalog nonidentifiability regime, exposure-diversification calculations, four figures and three tables. It retracts any interpretation of the selected-audit heuristic as superior to fixed12. The revision was executed and rendered locally. Priority and selective-journal acceptance are not established. No manuscript has been submitted.
+It evaluates 90 in-catalog and 12 assumption-violating worlds at three sample sizes, with 10,000 replications each. The 102 retained raw count arrays match local and GitHub execution. The [numerical workflow](https://github.com/plmaihuy-cloud/OSAT_RL/actions/runs/52125161783) passed; PDFs were built and visually checked locally. The current paper has seven figures and four tables.
 
-The earlier submission directory and archive below are preserved as version 1 for traceability. Their successful GitHub workflow does not certify the entire new revision. Use the academic revision as the current manuscript.
+More data quantify conditional performance and expose failure cases. They do not establish absolute priority, universal design superiority, physical-equipment validity, or journal acceptance. A close prior research archive is explicitly discussed. No manuscript has been submitted.
+
+The [academic_revision/](academic_revision/) directory preserves version 2. The earlier submission directory and archive below preserve version 1 for traceability; they are not the current main manuscript.
 
 ---
 
