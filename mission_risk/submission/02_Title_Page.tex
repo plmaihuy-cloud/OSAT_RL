@@ -1,0 +1,97 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{Title page}\label{title-page}
+
+\textbf{Pass-rate equivalence and mission-risk bounds in reset-based
+acceptance testing}
+
+\textbf{Author:} Mai Ngoc Huy
+
+\textbf{Affiliation:} WorldQuant University, Washington, DC 20002, USA
+
+\textbf{Corresponding author:} Mai Ngoc Huy
+
+\textbf{Email:} plmaihuy@gmail.com
+
+\textbf{ORCID:} https://orcid.org/0009-0001-2812-2689
+
+\textbf{Article type:} Original Research Article
+
+\subsection{Data and code
+availability}\label{data-and-code-availability}
+
+Source and synthetic reference data are supplied as supplementary
+material. The author repository contains the research on branch
+mission-risk/submission-package:
+https://github.com/plmaihuy-cloud/OSAT\_RL/tree/mission-risk/submission-package/mission\_risk
+
+\subsection{Funding}\label{funding}
+
+{[}Author confirmation required for this study.{]}
+
+\subsection{Declaration of conflicting
+interest}\label{declaration-of-conflicting-interest}
+
+{[}Author confirmation required for this study.{]}
+
+\subsection{Acknowledgments and AI
+assistance}\label{acknowledgments-and-ai-assistance}
+
+ChatGPT assisted with literature retrieval, mathematical exposition,
+code development, numerical execution and drafting. Final author review
+and approval remain the responsibility of the human author.
+
+\end{document}

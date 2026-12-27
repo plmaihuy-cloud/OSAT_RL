@@ -1,0 +1,25 @@
+{
+  "documents": {
+    "01_Manuscript": {
+      "pages": 7,
+      "characters": 21481,
+      "page_boundary_violations": [],
+      "replacement_characters": 0
+    },
+    "02_Title_Page": {
+      "pages": 1,
+      "characters": 979,
+      "page_boundary_violations": [],
+      "replacement_characters": 0
+    },
+    "03_Cover_Letter": {
+      "pages": 1,
+      "characters": 1123,
+      "page_boundary_violations": [],
+      "replacement_characters": 0
+    }
+  },
+  "pending_author_declarations": true,
+  "visual_review": "Pending review of rendered PNG pages",
+  "source_commit": "9ae3a14426f3b46bc7f3c9181c2be1c50a7be779"
+}

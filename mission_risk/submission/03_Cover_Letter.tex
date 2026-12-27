@@ -1,0 +1,80 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+Dear Editor,
+
+Please consider ``Pass-rate equivalence and mission-risk bounds in
+reset-based acceptance testing'' as an Original Research Article for the
+Journal of Risk and Reliability.
+
+The manuscript examines a specific limitation of binary screening
+evidence: populations can have identical acceptance-test observations
+but different post-screen mission risks. It combines sharp
+finite-mixture bounds with a two-stage audit implementation and compares
+repeated screening, fixed audits, selected audits, point estimation and
+direct mission follow-up under a declared planned-time budget. The
+analysis includes an exact reset-model counterexample and reports
+unfavorable comparisons as well as favorable ones.
+
+The study is mathematical and computational. It does not claim
+validation on controllers or EtherCAT hardware, a new general
+linear-fractional optimization method, or superiority of adaptive audit
+selection. The accompanying source and synthetic reference data support
+reproducibility.
+
+Sincerely, Mai Ngoc Huy WorldQuant University, Washington, DC 20002, USA
+plmaihuy@gmail.com ORCID: 0009-0001-2812-2689
+
+\end{document}
